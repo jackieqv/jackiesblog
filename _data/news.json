@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "TOIL/TIL: Approved Time Sheet Hours to Permanent Time Account Days in SAP SuccessFactors",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/toil-til-approved-time-sheet-hours-to-permanent-time-account-days-in-sap/ba-p/14531415",
+      "published": "29 Nov 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-11-29T18:40:00+00:00"
+    },
+    {
       "title": "Selecting the Latest Modified Business Trip Record from Historical MDF Data Using SAP CPI",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/selecting-the-latest-modified-business-trip-record-from-historical-mdf-data/ba-p/14514206",
       "published": "27 Nov 2026",
@@ -64,13 +71,6 @@
       "published": "25 Nov 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-11-25T17:18:38+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors Global Search Outage on HCM55:Root Cause Analysis and Lessons for",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-global-search-outage-on-hcm55-root-cause-analysis-and/ba-p/14529678",
-      "published": "25 Nov 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-11-25T16:19:55+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-      "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+      "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
       "published": "29 Nov 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-29T11:36:45+01:00"
+      "sort_date": "2026-11-29T19:44:09+01:00"
     },
     {
-      "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
+      "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
       "published": "29 Nov 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-29T11:17:27+01:00"
+      "sort_date": "2026-11-29T19:19:36+01:00"
     },
     {
-      "title": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-      "link": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+      "title": "Schuster bleibt Präsident des Zentralrats der Juden",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
       "published": "29 Nov 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-29T11:00:15+01:00"
+      "sort_date": "2026-11-29T17:56:34+01:00"
     },
     {
-      "title": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-      "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "29 Nov 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-11-29T10:26:00+00:00"
-    },
-    {
-      "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-      "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
       "published": "29 Nov 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-29T10:14:56+01:00"
+      "sort_date": "2026-11-29T17:41:03+01:00"
+    },
+    {
+      "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+      "published": "29 Nov 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-11-29T16:44:41+01:00"
     }
   ],
   "Food": []
