@@ -112,39 +112,39 @@
   ],
   "News": [
     {
+      "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+      "published": "29 Nov 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-11-29T02:43:27+01:00"
+    },
+    {
+      "title": "Erdbeben verursacht Schäden im Großraum Los Angeles",
+      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+      "published": "29 Nov 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-11-29T02:42:59+01:00"
+    },
+    {
+      "title": "New York feiert 100. Thanksgiving-Parade nach",
+      "link": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+      "published": "28 Nov 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-11-28T21:48:28+01:00"
+    },
+    {
+      "title": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
+      "published": "28 Nov 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-11-28T21:06:42+01:00"
+    },
+    {
       "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
       "link": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html",
       "published": "28 Nov 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-11-28T20:10:23+01:00"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-      "published": "28 Nov 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-28T19:08:12+01:00"
-    },
-    {
-      "title": "Warum die Preise wieder stärker steigen könnten",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
-      "published": "28 Nov 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-28T18:46:10+01:00"
-    },
-    {
-      "title": "Bundeskongress der Jusos: Heil wirbt um Unterstützung",
-      "link": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
-      "published": "28 Nov 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-28T18:15:17+01:00"
-    },
-    {
-      "title": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-      "link": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-      "published": "28 Nov 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-28T16:45:16+01:00"
     }
   ],
   "Food": []
