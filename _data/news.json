@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "EC to ECP Employee Replication: A Practical Troubleshooting and Design Guide from the Field",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/ec-to-ecp-employee-replication-a-practical-troubleshooting-and-design-guide/ba-p/14531465",
+      "published": "29 Nov 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-11-29T23:55:07+00:00"
+    },
+    {
       "title": "TOIL/TIL: Approved Time Sheet Hours to Permanent Time Account Days in SAP SuccessFactors",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/toil-til-approved-time-sheet-hours-to-permanent-time-account-days-in-sap/ba-p/14531415",
       "published": "29 Nov 2026",
@@ -64,13 +71,6 @@
       "published": "26 Nov 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-11-26T07:32:56+00:00"
-    },
-    {
-      "title": "Duplicate Transactions Triggered by the Escape Key, Patch Fix Confirmed for 30 November 2026",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/duplicate-transactions-triggered-by-the-escape-key-patch-fix-confirmed-for/ba-p/14529704",
-      "published": "25 Nov 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-11-25T17:18:38+00:00"
     }
   ],
   "Science": [
@@ -112,6 +112,20 @@
   ],
   "News": [
     {
+      "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "published": "30 Nov 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-11-30T01:04:18+01:00"
+    },
+    {
+      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+      "published": "29 Nov 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-11-29T21:29:30+01:00"
+    },
+    {
       "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
       "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
       "published": "29 Nov 2026",
@@ -131,20 +145,6 @@
       "published": "29 Nov 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-11-29T17:56:34+01:00"
-    },
-    {
-      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
-      "published": "29 Nov 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-29T17:41:03+01:00"
-    },
-    {
-      "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-      "published": "29 Nov 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-29T16:44:41+01:00"
     }
   ],
   "Food": []
