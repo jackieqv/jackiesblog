@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "HCM Brasil: eSocial – Nota Técnica S-1.3 Nº 08/2026 – Fim da Escala 6 x 1",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-esocial-nota-t%C3%A9cnica-s-1-3-n%C2%BA-08-2026-fim-da-escala-6-x-1/ba-p/14532041",
+      "published": "30 Nov 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-11-30T18:23:39+00:00"
+    },
+    {
       "title": "Managing Rotational Managers in SAP SuccessFactors Compensation",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/managing-rotational-managers-in-sap-successfactors-compensation/ba-p/14531426",
       "published": "30 Nov 2026",
@@ -64,16 +71,23 @@
       "published": "27 Nov 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-11-27T10:27:47+00:00"
-    },
-    {
-      "title": "SAP SPM Incentive Management - Data Integration - White Paper - Performance Tuning",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-spm-incentive-management-data-integration-white-paper-performance/ba-p/14522121",
-      "published": "26 Nov 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-11-26T07:45:28+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
+      "link": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
+      "published": "30 Nov 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-11-30T21:08:55+00:00"
+    },
+    {
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "published": "30 Nov 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-11-30T15:14:15+00:00"
+    },
     {
       "title": "A New Way to Extract Oxygen From Lunar Soil Could Support Bases on the Moon",
       "link": "https://singularityhub.com/2026/11/27/a-new-way-to-extract-oxygen-from-lunar-soil-could-support-bases-on-the-moon/",
@@ -94,57 +108,43 @@
       "published": "25 Nov 2026",
       "source": "SingularityHub",
       "sort_date": "2026-11-25T15:00:00+00:00"
-    },
-    {
-      "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-      "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-      "published": "25 Nov 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-11-25T14:00:49+00:00"
-    },
-    {
-      "title": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body",
-      "link": "https://singularityhub.com/2026/11/24/fda-set-to-approve-first-crispr-therapy-that-edits-genes-inside-the-body/",
-      "published": "24 Nov 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-11-24T16:57:26+00:00"
     }
   ],
   "News": [
     {
-      "title": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
-      "link": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
-      "published": "30 Nov 2026",
+      "title": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+      "link": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+      "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-30T13:51:07+01:00"
+      "sort_date": "2026-12-01T06:06:01+01:00"
     },
     {
-      "title": "Ökonomen kritisieren Schweitzers Rentenkonzept",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
-      "published": "30 Nov 2026",
+      "title": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
+      "link": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+      "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-30T13:49:24+01:00"
+      "sort_date": "2026-12-01T05:18:58+01:00"
     },
     {
-      "title": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
-      "link": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
-      "published": "30 Nov 2026",
+      "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+      "link": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
+      "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-30T13:48:06+01:00"
+      "sort_date": "2026-12-01T05:11:28+01:00"
     },
     {
-      "title": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
-      "link": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
-      "published": "30 Nov 2026",
+      "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+      "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+      "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-30T13:28:48+01:00"
+      "sort_date": "2026-12-01T05:09:12+01:00"
     },
     {
-      "title": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
-      "link": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
-      "published": "30 Nov 2026",
+      "title": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+      "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+      "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-11-30T13:13:37+01:00"
+      "sort_date": "2026-12-01T04:54:28+01:00"
     }
   ],
   "Food": []
