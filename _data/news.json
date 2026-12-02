@@ -38,6 +38,27 @@
   ],
   "Technology": [
     {
+      "title": "Building a PMGM Module Utilization Dashboard in SAP SuccessFactors Using Story Reports",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/building-a-pmgm-module-utilization-dashboard-in-sap-successfactors-using/ba-p/14531428",
+      "published": "01 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-01T11:19:26+00:00"
+    },
+    {
+      "title": "Implementing Custom 30/360 Proration in SAP SuccessFactors Variable Pay Using ALCF",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/implementing-custom-30-360-proration-in-sap-successfactors-variable-pay/ba-p/14531427",
+      "published": "01 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-01T10:37:14+00:00"
+    },
+    {
+      "title": "SAP SPM Incentive Management - Architecture - White Paper - Leading Practices Guide",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-spm-incentive-management-architecture-white-paper-leading-practices/ba-p/14522112",
+      "published": "01 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-01T09:04:44+00:00"
+    },
+    {
       "title": "HCM Brasil: eSocial – Nota Técnica S-1.3 Nº 08/2026 – Fim da Escala 6 x 1",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-esocial-nota-t%C3%A9cnica-s-1-3-n%C2%BA-08-2026-fim-da-escala-6-x-1/ba-p/14532041",
       "published": "30 Nov 2026",
@@ -50,30 +71,16 @@
       "published": "30 Nov 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-11-30T11:28:47+00:00"
-    },
-    {
-      "title": "EC to ECP Employee Replication: A Practical Troubleshooting and Design Guide from the Field",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/ec-to-ecp-employee-replication-a-practical-troubleshooting-and-design-guide/ba-p/14531465",
-      "published": "29 Nov 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-11-29T23:55:07+00:00"
-    },
-    {
-      "title": "TOIL/TIL: Approved Time Sheet Hours to Permanent Time Account Days in SAP SuccessFactors",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/toil-til-approved-time-sheet-hours-to-permanent-time-account-days-in-sap/ba-p/14531415",
-      "published": "29 Nov 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-11-29T18:40:00+00:00"
-    },
-    {
-      "title": "Selecting the Latest Modified Business Trip Record from Historical MDF Data Using SAP CPI",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/selecting-the-latest-modified-business-trip-record-from-historical-mdf-data/ba-p/14514206",
-      "published": "27 Nov 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-11-27T10:27:47+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "Mini Brains Took a Trip to Space. They Came Back Carrying Clues About Alzheimer’s.",
+      "link": "https://singularityhub.com/2026/12/01/mini-brains-took-a-trip-to-space-they-came-back-carrying-clues-about-alzheimers/",
+      "published": "01 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-01T21:44:53+00:00"
+    },
     {
       "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
       "link": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
@@ -101,50 +108,43 @@
       "published": "26 Nov 2026",
       "source": "SingularityHub",
       "sort_date": "2026-11-26T15:00:00+00:00"
-    },
-    {
-      "title": "This AI Tweaks LLM Neural Networks Like a Gene Editor",
-      "link": "https://singularityhub.com/2026/11/25/this-ai-tweaks-llm-neural-networks-like-a-gene-editor/",
-      "published": "25 Nov 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-11-25T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
-      "link": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
-      "published": "01 Dec 2026",
+      "title": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
+      "link": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+      "published": "02 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-01T06:06:01+01:00"
+      "sort_date": "2026-12-02T01:21:02+01:00"
     },
     {
-      "title": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
-      "link": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+      "title": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
+      "link": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
       "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-01T05:18:58+01:00"
+      "sort_date": "2026-12-01T21:39:04+01:00"
     },
     {
-      "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
-      "link": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
+      "title": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+      "link": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
       "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-01T05:11:28+01:00"
+      "sort_date": "2026-12-01T21:25:25+01:00"
     },
     {
-      "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-      "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+      "title": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
       "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-01T05:09:12+01:00"
+      "sort_date": "2026-12-01T21:21:54+01:00"
     },
     {
-      "title": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
-      "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+      "title": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+      "link": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
       "published": "01 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-01T04:54:28+01:00"
+      "sort_date": "2026-12-01T20:51:15+01:00"
     }
   ],
   "Food": []
