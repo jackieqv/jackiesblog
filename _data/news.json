@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "Country-Specific Formats Missing in BCUI After Importing the CSF Succession Data Model",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/country-specific-formats-missing-in-bcui-after-importing-the-csf-succession/ba-p/14535693",
+      "published": "04 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-04T04:21:23+00:00"
+    },
+    {
       "title": "SAP SPM Incentive Management - Architecture - White Paper - Leading Practices Guide",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-spm-incentive-management-architecture-white-paper-leading-practices/ba-p/14522112",
       "published": "03 Dec 2026",
@@ -64,13 +71,6 @@
       "published": "01 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-01T11:19:26+00:00"
-    },
-    {
-      "title": "Implementing Custom 30/360 Proration in SAP SuccessFactors Variable Pay Using ALCF",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/implementing-custom-30-360-proration-in-sap-successfactors-variable-pay/ba-p/14531427",
-      "published": "01 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-01T10:37:14+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
-      "link": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+      "title": "EU zahlt Ukraine weitere Hilfsgelder",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
       "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-04T03:22:35+01:00"
+      "sort_date": "2026-12-04T15:07:24+01:00"
     },
     {
-      "title": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-      "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-      "published": "03 Dec 2026",
+      "title": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
+      "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-03T21:41:25+01:00"
+      "sort_date": "2026-12-04T14:55:14+01:00"
     },
     {
-      "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-      "published": "03 Dec 2026",
+      "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
+      "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-03T21:10:25+01:00"
+      "sort_date": "2026-12-04T14:46:29+01:00"
     },
     {
-      "title": "\"Streaming-Kampf\" zwischen Indien und Pakistan",
-      "link": "https://www.dw.com/de/streaming-kampf-zwischen-indien-und-pakistan/a-80125952?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "03 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-03T20:52:00+00:00"
-    },
-    {
-      "title": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
-      "link": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
-      "published": "03 Dec 2026",
+      "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+      "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-03T20:26:00+01:00"
+      "sort_date": "2026-12-04T14:26:01+01:00"
+    },
+    {
+      "title": "Koalition einigt sich auf Änderungen an Pflegereform",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+      "published": "04 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-04T13:45:29+01:00"
     }
   ],
   "Food": []
