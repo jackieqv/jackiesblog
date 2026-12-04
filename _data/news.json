@@ -75,6 +75,20 @@
   ],
   "Science": [
     {
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "published": "04 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-04T15:16:26+00:00"
+    },
+    {
+      "title": "Companies Are Manufacturing Medicines in Space and Returning Them to Earth at 18,000 MPH",
+      "link": "https://singularityhub.com/2026/12/04/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-18000-mph/",
+      "published": "04 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-04T15:00:00+00:00"
+    },
+    {
       "title": "A Robot Just Assembled a Structure in Orbit—No Astronauts Required",
       "link": "https://singularityhub.com/2026/12/03/a-robot-just-assembled-a-structure-in-orbit-no-astronauts-required/",
       "published": "03 Dec 2026",
@@ -94,57 +108,43 @@
       "published": "01 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-01T21:44:53+00:00"
-    },
-    {
-      "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
-      "link": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
-      "published": "30 Nov 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-11-30T21:08:55+00:00"
-    },
-    {
-      "title": "Does Behavior Emerge From Beyond the Physical World?",
-      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "published": "30 Nov 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-11-30T15:14:15+00:00"
     }
   ],
   "News": [
     {
-      "title": "EU zahlt Ukraine weitere Hilfsgelder",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+      "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
       "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-04T15:07:24+01:00"
+      "sort_date": "2026-12-04T21:51:52+01:00"
     },
     {
-      "title": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
+      "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
+      "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
       "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-04T14:55:14+01:00"
+      "sort_date": "2026-12-04T21:31:11+01:00"
     },
     {
-      "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
-      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
+      "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
       "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-04T14:46:29+01:00"
+      "sort_date": "2026-12-04T20:52:44+01:00"
     },
     {
-      "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+      "title": "Nuklearexperte zur Explosion in russischer Atomanlage Sarow",
+      "link": "https://www.tagesschau.de/vorfall-in-russischem-atomforschungszentrum-100.html",
       "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-04T14:26:01+01:00"
+      "sort_date": "2026-12-04T19:58:56+01:00"
     },
     {
-      "title": "Koalition einigt sich auf Änderungen an Pflegereform",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+      "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
+      "link": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
       "published": "04 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-04T13:45:29+01:00"
+      "sort_date": "2026-12-04T19:51:08+01:00"
     }
   ],
   "Food": []
