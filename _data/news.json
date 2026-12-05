@@ -75,6 +75,13 @@
   ],
   "Science": [
     {
+      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 5)",
+      "link": "https://singularityhub.com/2026/12/05/this-weeks-awesome-tech-stories-from-around-the-web-through-december-5-2/",
+      "published": "05 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-05T15:00:00+00:00"
+    },
+    {
       "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
       "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
       "published": "04 Dec 2026",
@@ -101,50 +108,43 @@
       "published": "02 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-02T14:55:39+00:00"
-    },
-    {
-      "title": "Mini Brains Took a Trip to Space. They Came Back Carrying Clues About Alzheimer’s.",
-      "link": "https://singularityhub.com/2026/12/01/mini-brains-took-a-trip-to-space-they-came-back-carrying-clues-about-alzheimers/",
-      "published": "01 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-01T21:44:53+00:00"
     }
   ],
   "News": [
     {
-      "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
+      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
       "published": "05 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T06:31:23+01:00"
+      "sort_date": "2026-12-05T18:24:38+01:00"
     },
     {
-      "title": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
-      "link": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
+      "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+      "link": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
       "published": "05 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T05:56:08+01:00"
+      "sort_date": "2026-12-05T17:01:48+01:00"
     },
     {
-      "title": "Der Traum vom ewigen Leben: Was Walt Disney damit zu tun hat",
-      "link": "https://www.dw.com/de/der-traum-vom-ewigen-leben-was-walt-disney-damit-zu-tun-hat/a-80132860?maca=de-rss-de-top-1016-xml-mrss",
+      "title": "Förderung der rechtsextremen europäischen ESN auf dem Prüfstand",
+      "link": "https://www.dw.com/de/förderung-der-rechtsextremen-europäischen-esn-auf-dem-prüfstand/a-80149360?maca=de-rss-de-top-1016-xml-mrss",
       "published": "05 Dec 2026",
       "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-05T05:55:00+00:00"
+      "sort_date": "2026-12-05T16:32:00+00:00"
     },
     {
-      "title": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "link": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+      "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
       "published": "05 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T03:31:52+01:00"
+      "sort_date": "2026-12-05T16:27:46+01:00"
     },
     {
-      "title": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
-      "link": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+      "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
       "published": "05 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T03:03:03+01:00"
+      "sort_date": "2026-12-05T16:10:56+01:00"
     }
   ],
   "Food": []
