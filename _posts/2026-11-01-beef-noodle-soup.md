@@ -1,7 +1,7 @@
 ---
 title: "Beef Noodle Soup"
-published: false
-date: 2026-10-30
+published: true
+date: 2026-12-05
 categories:
   - food
 tags:
@@ -19,7 +19,7 @@ Ingredients:
 ## Ingredients
 
 - Beef for soup (ca. 500g)
-- Beef bones (ca. 200g)
+- Beef bone (one piece, ca. 200g)
 - Soup vegetables
 - 2 large onions
 - 1 tbsp tomate paste
