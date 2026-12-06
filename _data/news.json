@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
+      "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
+      "link": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
+      "published": "07 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-07T00:03:13+01:00"
+    },
+    {
+      "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
       "published": "06 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-06T15:51:45+01:00"
+      "sort_date": "2026-12-06T22:43:43+01:00"
     },
     {
-      "title": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
+      "title": "Eisenkot meldet Regierungsbildung in Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
       "published": "06 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-06T15:50:07+01:00"
+      "sort_date": "2026-12-06T21:10:48+01:00"
     },
     {
-      "title": "WEF: Millionen Jobs kommen hinzu, Weiterbildungslücke wächst",
-      "link": "https://www.dw.com/de/wef-millionen-jobs-kommen-hinzu-weiterbildungslücke-wächst/a-80152975?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "06 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-06T15:00:00+00:00"
-    },
-    {
-      "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-      "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+      "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+      "link": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
       "published": "06 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-06T14:56:06+01:00"
+      "sort_date": "2026-12-06T20:40:24+01:00"
     },
     {
-      "title": "Parteitag der Grünen: Jetzt vor allem die Demokratie verteidigen",
-      "link": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-top-1016-xml-mrss",
+      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
       "published": "06 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-06T14:00:00+00:00"
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-06T20:08:47+01:00"
     }
   ],
   "Food": []
