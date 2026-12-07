@@ -38,6 +38,20 @@
   ],
   "Technology": [
     {
+      "title": "Collecting Education Details in Onboarding with a Custom MDF and Syncing Them to Background Elements",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/collecting-education-details-in-onboarding-with-a-custom-mdf-and-syncing/ba-p/14446118",
+      "published": "07 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-07T10:28:32+00:00"
+    },
+    {
+      "title": "ECP Says \"Documents Transferred\". S/4HANA Says \"No Document\".  Who Is Right?",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/ecp-says-quot-documents-transferred-quot-s-4hana-says-quot-no-document-quot/ba-p/14529966",
+      "published": "07 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-07T10:26:07+00:00"
+    },
+    {
       "title": "Country-Specific Formats Missing in BCUI After Importing the CSF Succession Data Model",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/country-specific-formats-missing-in-bcui-after-importing-the-csf-succession/ba-p/14535693",
       "published": "04 Dec 2026",
@@ -57,23 +71,23 @@
       "published": "02 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-02T22:37:56+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-successfactors-hcm-earns-2027-trustradius-buyer-s-choice-award/ba-p/14534128",
-      "published": "02 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-02T17:07:55+00:00"
-    },
-    {
-      "title": "Building a PMGM Module Utilization Dashboard in SAP SuccessFactors Using Story Reports",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/building-a-pmgm-module-utilization-dashboard-in-sap-successfactors-using/ba-p/14531428",
-      "published": "01 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-01T11:19:26+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface",
+      "link": "https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/",
+      "published": "07 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-07T22:28:29+00:00"
+    },
+    {
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "published": "07 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-07T15:30:54+00:00"
+    },
     {
       "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 5)",
       "link": "https://singularityhub.com/2026/12/05/this-weeks-awesome-tech-stories-from-around-the-web-through-december-5-2/",
@@ -94,57 +108,43 @@
       "published": "04 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-04T15:00:00+00:00"
-    },
-    {
-      "title": "A Robot Just Assembled a Structure in Orbit—No Astronauts Required",
-      "link": "https://singularityhub.com/2026/12/03/a-robot-just-assembled-a-structure-in-orbit-no-astronauts-required/",
-      "published": "03 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-03T15:00:00+00:00"
-    },
-    {
-      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-      "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-      "published": "02 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-02T14:55:39+00:00"
     }
   ],
   "News": [
     {
-      "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-      "link": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+      "title": "Macron weiht trotz Kritik moderne Kirchenfenster in Notre-Dame ein",
+      "link": "https://www.tagesschau.de/kultur/kirchenfenster-notre-dame-100.html",
       "published": "07 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-07T07:42:11+01:00"
+      "sort_date": "2026-12-07T21:42:50+01:00"
     },
     {
-      "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+      "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html",
       "published": "07 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-07T07:30:44+01:00"
+      "sort_date": "2026-12-07T20:39:30+01:00"
     },
     {
-      "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
-      "link": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
+      "title": "ARD-Umfrage: Leichte Verschiebung nach rechts",
+      "link": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
       "published": "07 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-07T07:11:24+01:00"
+      "sort_date": "2026-12-07T19:20:32+01:00"
     },
     {
-      "title": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
-      "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+      "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
       "published": "07 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-07T06:00:18+01:00"
+      "sort_date": "2026-12-07T19:09:17+01:00"
     },
     {
-      "title": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
-      "link": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
+      "title": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+      "link": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
       "published": "07 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-07T05:01:45+01:00"
+      "sort_date": "2026-12-07T18:25:58+01:00"
     }
   ],
   "Food": []
