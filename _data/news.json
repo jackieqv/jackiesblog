@@ -38,6 +38,27 @@
   ],
   "Technology": [
     {
+      "title": "Your Runway to Autonomous Learning and Talent",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/your-runway-to-autonomous-learning-and-talent/ba-p/14537804",
+      "published": "08 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-08T20:26:09+00:00"
+    },
+    {
+      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and/ba-p/14536914",
+      "published": "08 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-08T11:28:56+00:00"
+    },
+    {
+      "title": "Delegation for Performance Reviews in SAP SuccessFactors: How It Works and Which Permissions to Give",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/delegation-for-performance-reviews-in-sap-successfactors-how-it-works-and/ba-p/14532633",
+      "published": "08 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-08T11:26:14+00:00"
+    },
+    {
       "title": "Collecting Education Details in Onboarding with a Custom MDF and Syncing Them to Background Elements",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/collecting-education-details-in-onboarding-with-a-custom-mdf-and-syncing/ba-p/14446118",
       "published": "07 Dec 2026",
@@ -50,30 +71,16 @@
       "published": "07 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-07T10:26:07+00:00"
-    },
-    {
-      "title": "Country-Specific Formats Missing in BCUI After Importing the CSF Succession Data Model",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/country-specific-formats-missing-in-bcui-after-importing-the-csf-succession/ba-p/14535693",
-      "published": "04 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-04T04:21:23+00:00"
-    },
-    {
-      "title": "SAP SPM Incentive Management - Architecture - White Paper - Leading Practices Guide",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-spm-incentive-management-architecture-white-paper-leading-practices/ba-p/14522112",
-      "published": "03 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-03T12:16:18+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors Role-Based Permissions: A Practical Troubleshooting Guide from the Field",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-role-based-permissions-a-practical-troubleshooting-guide/ba-p/14534548",
-      "published": "02 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-02T22:37:56+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "Scientists Fuse Living Brain Cells With Electronics to Build a New Kind of Computer",
+      "link": "https://singularityhub.com/2026/12/08/scientists-fuse-living-brain-cells-with-electronics-to-build-a-new-kind-of-computer/",
+      "published": "08 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-08T18:05:15+00:00"
+    },
     {
       "title": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface",
       "link": "https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/",
@@ -101,50 +108,43 @@
       "published": "04 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-04T15:16:26+00:00"
-    },
-    {
-      "title": "Companies Are Manufacturing Medicines in Space and Returning Them to Earth at 18,000 MPH",
-      "link": "https://singularityhub.com/2026/12/04/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-18000-mph/",
-      "published": "04 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-04T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-      "published": "08 Dec 2026",
+      "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
+      "published": "09 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-08T10:54:15+01:00"
+      "sort_date": "2026-12-09T00:00:15+01:00"
     },
     {
-      "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
-      "link": "https://www.tagesschau.de/inland/sachsen-anhalt-erster-wahlgang-100.html",
+      "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
       "published": "08 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-08T10:41:30+01:00"
+      "sort_date": "2026-12-08T23:09:37+01:00"
     },
     {
-      "title": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+      "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
       "published": "08 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-08T09:45:55+01:00"
+      "sort_date": "2026-12-08T22:03:39+01:00"
     },
     {
-      "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
-      "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+      "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+      "link": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
       "published": "08 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-08T09:06:21+01:00"
+      "sort_date": "2026-12-08T19:42:12+01:00"
     },
     {
-      "title": "Wadephul in China - Putin, Handel und viel Schnee",
-      "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+      "title": "\"Zäsur für die politische Kultur der Bundesrepublik\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html",
       "published": "08 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-08T08:55:55+01:00"
+      "sort_date": "2026-12-08T19:14:05+01:00"
     }
   ],
   "Food": []
