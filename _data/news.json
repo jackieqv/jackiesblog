@@ -38,6 +38,27 @@
   ],
   "Technology": [
     {
+      "title": "First and Last Day of Month in SuccessFactors Integration Center Using Only Calculated Fields",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/first-and-last-day-of-month-in-successfactors-integration-center-using-only/ba-p/14539553",
+      "published": "10 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-10T16:00:55+00:00"
+    },
+    {
+      "title": "SAP SuccessFactors EC Time Off: Leave Clubbing Using Take Rules",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-ec-time-off-leave-clubbing-using-take-rules/ba-p/14539485",
+      "published": "10 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-10T13:00:10+00:00"
+    },
+    {
+      "title": "Fixing Merit Proration Errors in SAP SuccessFactors Compensation",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/fixing-merit-proration-errors-in-sap-successfactors-compensation/ba-p/14538859",
+      "published": "10 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-10T10:56:37+00:00"
+    },
+    {
       "title": "SAP SuccessFactors Annual Merit Planning and Quarterly Bonus: A Practical Setup and Cycle Guide",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-annual-merit-planning-and-quarterly-bonus-a-practical/ba-p/14539043",
       "published": "09 Dec 2026",
@@ -50,30 +71,16 @@
       "published": "09 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-12-09T20:24:39+00:00"
-    },
-    {
-      "title": "HCM Colombia: Seguridad Social por Eventos",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-colombia-seguridad-social-por-eventos/ba-p/14524217",
-      "published": "09 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-09T20:23:39+00:00"
-    },
-    {
-      "title": "1H 2027 Compliance Updates for Onboarding",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/1h-2027-compliance-updates-for-onboarding/ba-p/14538881",
-      "published": "09 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-09T16:21:20+00:00"
-    },
-    {
-      "title": "2H 2026 Release: Key Resources",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-key-resources/ba-p/14538791",
-      "published": "09 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-09T14:12:48+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology",
+      "link": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
+      "published": "10 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-10T15:00:00+00:00"
+    },
     {
       "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
       "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
@@ -101,50 +108,43 @@
       "published": "07 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-07T15:30:54+00:00"
-    },
-    {
-      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 5)",
-      "link": "https://singularityhub.com/2026/12/05/this-weeks-awesome-tech-stories-from-around-the-web-through-december-5-2/",
-      "published": "05 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-05T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html",
-      "published": "09 Dec 2026",
+      "title": "Marktbericht: Anleger scheuen weitere Risiken",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
+      "published": "10 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T22:12:25+01:00"
+      "sort_date": "2026-12-10T18:10:21+01:00"
     },
     {
-      "title": "Kampf gegen Inflation: Fed hebt Leitzins an",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
-      "published": "09 Dec 2026",
+      "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
+      "published": "10 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T21:41:45+01:00"
+      "sort_date": "2026-12-10T17:29:28+01:00"
     },
     {
-      "title": "Schwesig will für SPD-Parteivorsitz kandidieren",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
-      "published": "09 Dec 2026",
+      "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
+      "published": "10 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T20:39:49+01:00"
+      "sort_date": "2026-12-10T17:11:44+01:00"
     },
     {
-      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
-      "published": "09 Dec 2026",
+      "title": "UN-Konferenz: Mehr sauberes Wasser - auch dank KI?",
+      "link": "https://www.tagesschau.de/ausland/asien/un-wasserkonferenz-106.html",
+      "published": "10 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T20:00:35+01:00"
+      "sort_date": "2026-12-10T17:11:10+01:00"
     },
     {
-      "title": "Pistorius stellt neue Bundeswehr-Struktur vor",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html",
-      "published": "09 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T19:56:47+01:00"
+      "title": "Menschenrechte in Deutschland: Es steht viel auf dem Spiel",
+      "link": "https://www.dw.com/de/menschenrechte-in-deutschland-es-steht-viel-auf-dem-spiel/a-80193264?maca=de-rss-de-top-1016-xml-mrss",
+      "published": "10 Dec 2026",
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-10T17:10:00+00:00"
     }
   ],
   "Food": []
