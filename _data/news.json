@@ -1,79 +1,86 @@
 {
   "Education": [
     {
-      "title": "A new window to the early universe (and aliens?)",
-      "link": "https://bigthink.com/13-8/james-webb-telescope",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T16:00:00+00:00"
+      "title": "There Is No Life That Cannot Be Successfully Prosecuted From the Right Angle",
+      "link": "https://coffeeandjunk.substack.com/p/position",
+      "published": "26 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-26T12:30:37+00:00"
     },
     {
-      "title": "The cruelest people in Russian history",
-      "link": "https://bigthink.com/politics-current-affairs/worst-cruelest-people-russian-history",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T15:00:00+00:00"
+      "title": "Low Ego Is Not Thinking Less of Yourself",
+      "link": "https://coffeeandjunk.substack.com/p/low-ego",
+      "published": "12 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-12T12:32:08+00:00"
     },
     {
-      "title": "Mindfulness: New age craze or science-backed solution?",
-      "link": "https://bigthink.com/mind-brain/mindfulness-science",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:40:03+00:00"
+      "title": "I Cannot Quite Respect a Goodness That Refuses Effectiveness",
+      "link": "https://coffeeandjunk.substack.com/p/effective-hero",
+      "published": "21 Jun 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-06-21T12:31:15+00:00"
     },
     {
-      "title": "Big Tech and privacy: Apple flirts with the \"dark side\"",
-      "link": "https://bigthink.com/technology-innovation/big-tech-privacy-apple",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:00:00+00:00"
+      "title": "The Kind of Happiness That Does Not Explain Itself",
+      "link": "https://coffeeandjunk.substack.com/p/unexplained-happiness",
+      "published": "17 May 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-05-17T12:30:00+00:00"
     },
     {
-      "title": "What happens when two different respiratory viruses infect the same cell?",
-      "link": "https://bigthink.com/surprising-science/two-viruses-one-cell",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T07:35:26+00:00"
+      "title": "Some Absences Are Not Problems to Be Solved but Realities to Be Carried",
+      "link": "https://coffeeandjunk.substack.com/p/absence",
+      "published": "25 Jan 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-01-25T12:31:21+00:00"
     }
   ],
   "Technology": [
     {
-      "title": "Your Runway to Autonomous Learning and Talent",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/your-runway-to-autonomous-learning-and-talent/ba-p/14537804",
-      "published": "08 Dec 2026",
+      "title": "SAP SuccessFactors Annual Merit Planning and Quarterly Bonus: A Practical Setup and Cycle Guide",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-annual-merit-planning-and-quarterly-bonus-a-practical/ba-p/14539043",
+      "published": "09 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-09T23:59:11+00:00"
+    },
+    {
+      "title": "HCM Colombian: Social Security by Events",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-colombian-social-security-by-events/ba-p/14523561",
+      "published": "09 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-08T20:26:09+00:00"
+      "sort_date": "2026-12-09T20:24:39+00:00"
     },
     {
-      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and/ba-p/14536914",
-      "published": "08 Dec 2026",
+      "title": "HCM Colombia: Seguridad Social por Eventos",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-colombia-seguridad-social-por-eventos/ba-p/14524217",
+      "published": "09 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-08T11:28:56+00:00"
+      "sort_date": "2026-12-09T20:23:39+00:00"
     },
     {
-      "title": "Delegation for Performance Reviews in SAP SuccessFactors: How It Works and Which Permissions to Give",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/delegation-for-performance-reviews-in-sap-successfactors-how-it-works-and/ba-p/14532633",
-      "published": "08 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-08T11:26:14+00:00"
+      "title": "1H 2027 Compliance Updates for Onboarding",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/1h-2027-compliance-updates-for-onboarding/ba-p/14538881",
+      "published": "09 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-09T16:21:20+00:00"
     },
     {
-      "title": "Collecting Education Details in Onboarding with a Custom MDF and Syncing Them to Background Elements",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/collecting-education-details-in-onboarding-with-a-custom-mdf-and-syncing/ba-p/14446118",
-      "published": "07 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-07T10:28:32+00:00"
-    },
-    {
-      "title": "ECP Says \"Documents Transferred\". S/4HANA Says \"No Document\".  Who Is Right?",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/ecp-says-quot-documents-transferred-quot-s-4hana-says-quot-no-document-quot/ba-p/14529966",
-      "published": "07 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-07T10:26:07+00:00"
+      "title": "2H 2026 Release: Key Resources",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-key-resources/ba-p/14538791",
+      "published": "09 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-09T14:12:48+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "published": "09 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-09T17:05:25+00:00"
+    },
     {
       "title": "Scientists Fuse Living Brain Cells With Electronics to Build a New Kind of Computer",
       "link": "https://singularityhub.com/2026/12/08/scientists-fuse-living-brain-cells-with-electronics-to-build-a-new-kind-of-computer/",
@@ -101,50 +108,43 @@
       "published": "05 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-05T15:00:00+00:00"
-    },
-    {
-      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "published": "04 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-04T15:16:26+00:00"
     }
   ],
   "News": [
     {
-      "title": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
-      "link": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
+      "title": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html",
       "published": "09 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T10:41:41+01:00"
+      "sort_date": "2026-12-09T22:12:25+01:00"
     },
     {
-      "title": "Prinzessin Dianas \"Rachekleid\" wird versteigert",
-      "link": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
+      "title": "Kampf gegen Inflation: Fed hebt Leitzins an",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
       "published": "09 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T10:34:04+01:00"
+      "sort_date": "2026-12-09T21:41:45+01:00"
     },
     {
-      "title": "12-Uhr-Regel an Tankstellen wird wieder abgeschafft",
-      "link": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
+      "title": "Schwesig will für SPD-Parteivorsitz kandidieren",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
       "published": "09 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T10:31:22+01:00"
+      "sort_date": "2026-12-09T20:39:49+01:00"
     },
     {
-      "title": "Marktbericht: Die Aktienkurse steigen wieder",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
       "published": "09 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T10:31:20+01:00"
+      "sort_date": "2026-12-09T20:00:35+01:00"
     },
     {
-      "title": "Volkswagen korrigiert Umsatzprognose nach unten",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-prognose-kosten-konzernumbau-100.html",
+      "title": "Pistorius stellt neue Bundeswehr-Struktur vor",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html",
       "published": "09 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-09T10:22:33+01:00"
+      "sort_date": "2026-12-09T19:56:47+01:00"
     }
   ],
   "Food": []
