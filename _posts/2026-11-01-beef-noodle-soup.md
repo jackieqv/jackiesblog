@@ -1,6 +1,7 @@
 ---
 title: "Beef Noodle Soup"
 published: true
+show_in_recent_posts: false
 date: 2026-12-05
 categories:
   - food
