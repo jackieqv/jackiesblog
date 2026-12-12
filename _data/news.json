@@ -75,6 +75,20 @@
   ],
   "Science": [
     {
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "published": "11 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-11T16:15:03+00:00"
+    },
+    {
+      "title": "AI Might Be Skewing Intelligence Analysts’ Thinking",
+      "link": "https://singularityhub.com/2026/12/11/ai-might-be-skewing-intelligence-analysts-thinking/",
+      "published": "11 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-11T15:00:05+00:00"
+    },
+    {
       "title": "ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology",
       "link": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
       "published": "10 Dec 2026",
@@ -94,57 +108,43 @@
       "published": "08 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-08T18:05:15+00:00"
-    },
-    {
-      "title": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface",
-      "link": "https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/",
-      "published": "07 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-07T22:28:29+00:00"
-    },
-    {
-      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-      "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-      "published": "07 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-07T15:30:54+00:00"
     }
   ],
   "News": [
     {
-      "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
-      "published": "11 Dec 2026",
+      "title": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze",
+      "link": "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html",
+      "published": "12 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-11T09:53:28+01:00"
+      "sort_date": "2026-12-12T02:54:01+01:00"
     },
     {
-      "title": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
+      "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
       "published": "11 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-11T09:28:52+01:00"
+      "sort_date": "2026-12-11T22:31:20+01:00"
     },
     {
-      "title": "27.000 Menschen in Deutschland in Abschiebehaft",
-      "link": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
+      "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
+      "link": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
       "published": "11 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-11T09:18:24+01:00"
+      "sort_date": "2026-12-11T20:02:27+01:00"
     },
     {
-      "title": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-      "link": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
+      "title": "\"Freedom Day\": Initiative kauft deutschlandweit Schwarzfahrer frei",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/schwarzfahren-haftstrafe-100.html",
       "published": "11 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-11T09:05:07+01:00"
+      "sort_date": "2026-12-11T19:55:34+01:00"
     },
     {
-      "title": "Marktbericht: US-Techbranche dürfte DAX tief ins Minus drücken",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
+      "title": "Russische Teams werden von Sportwettbewerben in EU verbannt",
+      "link": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
       "published": "11 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-11T07:33:19+01:00"
+      "sort_date": "2026-12-11T19:47:14+01:00"
     }
   ],
   "Food": []
