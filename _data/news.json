@@ -1,150 +1,150 @@
 {
   "Education": [
     {
-      "title": "A new window to the early universe (and aliens?)",
-      "link": "https://bigthink.com/13-8/james-webb-telescope",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T16:00:00+00:00"
+      "title": "There Is No Life That Cannot Be Successfully Prosecuted From the Right Angle",
+      "link": "https://coffeeandjunk.substack.com/p/position",
+      "published": "26 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-26T12:30:37+00:00"
     },
     {
-      "title": "The cruelest people in Russian history",
-      "link": "https://bigthink.com/politics-current-affairs/worst-cruelest-people-russian-history",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T15:00:00+00:00"
+      "title": "Low Ego Is Not Thinking Less of Yourself",
+      "link": "https://coffeeandjunk.substack.com/p/low-ego",
+      "published": "12 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-12T12:32:08+00:00"
     },
     {
-      "title": "Mindfulness: New age craze or science-backed solution?",
-      "link": "https://bigthink.com/mind-brain/mindfulness-science",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:40:03+00:00"
+      "title": "I Cannot Quite Respect a Goodness That Refuses Effectiveness",
+      "link": "https://coffeeandjunk.substack.com/p/effective-hero",
+      "published": "21 Jun 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-06-21T12:31:15+00:00"
     },
     {
-      "title": "Big Tech and privacy: Apple flirts with the \"dark side\"",
-      "link": "https://bigthink.com/technology-innovation/big-tech-privacy-apple",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:00:00+00:00"
+      "title": "The Kind of Happiness That Does Not Explain Itself",
+      "link": "https://coffeeandjunk.substack.com/p/unexplained-happiness",
+      "published": "17 May 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-05-17T12:30:00+00:00"
     },
     {
-      "title": "What happens when two different respiratory viruses infect the same cell?",
-      "link": "https://bigthink.com/surprising-science/two-viruses-one-cell",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T07:35:26+00:00"
+      "title": "Some Absences Are Not Problems to Be Solved but Realities to Be Carried",
+      "link": "https://coffeeandjunk.substack.com/p/absence",
+      "published": "25 Jan 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-01-25T12:31:21+00:00"
     }
   ],
   "Technology": [
     {
-      "title": "Country-Specific Formats Missing in BCUI After Importing the CSF Succession Data Model",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/country-specific-formats-missing-in-bcui-after-importing-the-csf-succession/ba-p/14535693",
-      "published": "04 Dec 2026",
+      "title": "Publish amount from Comp Planning to multiple Pay Components in Employee Central",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/publish-amount-from-comp-planning-to-multiple-pay-components-in-employee/ba-p/14538170",
+      "published": "12 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-04T04:21:23+00:00"
+      "sort_date": "2026-12-12T06:08:13+00:00"
     },
     {
-      "title": "SAP SPM Incentive Management - Architecture - White Paper - Leading Practices Guide",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-spm-incentive-management-architecture-white-paper-leading-practices/ba-p/14522112",
-      "published": "03 Dec 2026",
+      "title": "Showing job relationship coverage in the SAP SuccessFactors org chart",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/showing-job-relationship-coverage-in-the-sap-successfactors-org-chart/ba-p/14532885",
+      "published": "11 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-11T05:41:25+00:00"
+    },
+    {
+      "title": "eSocial - Nota Técnica S-1.3 Nº 07/2026 - Fase 3 Concluída",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/esocial-nota-t%C3%A9cnica-s-1-3-n%C2%BA-07-2026-fase-3-conclu%C3%ADda/ba-p/14539633",
+      "published": "10 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-03T12:16:18+00:00"
+      "sort_date": "2026-12-10T17:59:46+00:00"
     },
     {
-      "title": "SAP SuccessFactors Role-Based Permissions: A Practical Troubleshooting Guide from the Field",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-role-based-permissions-a-practical-troubleshooting-guide/ba-p/14534548",
-      "published": "02 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-02T22:37:56+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-successfactors-hcm-earns-2027-trustradius-buyer-s-choice-award/ba-p/14534128",
-      "published": "02 Dec 2026",
+      "title": "First and Last Day of Month in SuccessFactors Integration Center Using Only Calculated Fields",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/first-and-last-day-of-month-in-successfactors-integration-center-using-only/ba-p/14539553",
+      "published": "10 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-02T17:07:55+00:00"
+      "sort_date": "2026-12-10T16:00:55+00:00"
     },
     {
-      "title": "Building a PMGM Module Utilization Dashboard in SAP SuccessFactors Using Story Reports",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/building-a-pmgm-module-utilization-dashboard-in-sap-successfactors-using/ba-p/14531428",
-      "published": "01 Dec 2026",
+      "title": "SAP SuccessFactors EC Time Off: Leave Clubbing Using Take Rules",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-ec-time-off-leave-clubbing-using-take-rules/ba-p/14539485",
+      "published": "10 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-01T11:19:26+00:00"
+      "sort_date": "2026-12-10T13:00:10+00:00"
     }
   ],
   "Science": [
     {
-      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 5)",
-      "link": "https://singularityhub.com/2026/12/05/this-weeks-awesome-tech-stories-from-around-the-web-through-december-5-2/",
-      "published": "05 Dec 2026",
+      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 12)",
+      "link": "https://singularityhub.com/2026/12/12/this-weeks-awesome-tech-stories-from-around-the-web-through-december-12-2/",
+      "published": "12 Dec 2026",
       "source": "SingularityHub",
-      "sort_date": "2026-12-05T15:00:00+00:00"
+      "sort_date": "2026-12-12T15:00:00+00:00"
     },
     {
-      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "published": "04 Dec 2026",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "published": "11 Dec 2026",
       "source": "Quanta Magazine",
-      "sort_date": "2026-12-04T15:16:26+00:00"
+      "sort_date": "2026-12-11T16:15:03+00:00"
     },
     {
-      "title": "Companies Are Manufacturing Medicines in Space and Returning Them to Earth at 18,000 MPH",
-      "link": "https://singularityhub.com/2026/12/04/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-18000-mph/",
-      "published": "04 Dec 2026",
+      "title": "AI Might Be Skewing Intelligence Analysts’ Thinking",
+      "link": "https://singularityhub.com/2026/12/11/ai-might-be-skewing-intelligence-analysts-thinking/",
+      "published": "11 Dec 2026",
       "source": "SingularityHub",
-      "sort_date": "2026-12-04T15:00:00+00:00"
+      "sort_date": "2026-12-11T15:00:05+00:00"
     },
     {
-      "title": "A Robot Just Assembled a Structure in Orbit—No Astronauts Required",
-      "link": "https://singularityhub.com/2026/12/03/a-robot-just-assembled-a-structure-in-orbit-no-astronauts-required/",
-      "published": "03 Dec 2026",
+      "title": "ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology",
+      "link": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
+      "published": "10 Dec 2026",
       "source": "SingularityHub",
-      "sort_date": "2026-12-03T15:00:00+00:00"
+      "sort_date": "2026-12-10T15:00:00+00:00"
     },
     {
-      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-      "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-      "published": "02 Dec 2026",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "published": "09 Dec 2026",
       "source": "Quanta Magazine",
-      "sort_date": "2026-12-02T14:55:39+00:00"
+      "sort_date": "2026-12-09T17:05:25+00:00"
     }
   ],
   "News": [
     {
-      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-      "published": "05 Dec 2026",
+      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+      "published": "12 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T18:24:38+01:00"
+      "sort_date": "2026-12-12T17:48:12+01:00"
     },
     {
-      "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
-      "link": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
-      "published": "05 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T17:01:48+01:00"
-    },
-    {
-      "title": "Förderung der rechtsextremen europäischen ESN auf dem Prüfstand",
-      "link": "https://www.dw.com/de/förderung-der-rechtsextremen-europäischen-esn-auf-dem-prüfstand/a-80149360?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "05 Dec 2026",
+      "title": "Barič: Liegt Serbiens Rüstungsindustrie in Schutt und Asche?",
+      "link": "https://www.dw.com/de/barič-liegt-serbiens-rüstungsindustrie-in-schutt-und-asche/a-80209279?maca=de-rss-de-top-1016-xml-mrss",
+      "published": "12 Dec 2026",
       "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-05T16:32:00+00:00"
+      "sort_date": "2026-12-12T17:11:00+00:00"
     },
     {
-      "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-      "published": "05 Dec 2026",
+      "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+      "link": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+      "published": "12 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T16:27:46+01:00"
+      "sort_date": "2026-12-12T16:33:55+01:00"
     },
     {
-      "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
-      "published": "05 Dec 2026",
+      "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+      "published": "12 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-05T16:10:56+01:00"
+      "sort_date": "2026-12-12T15:40:59+01:00"
+    },
+    {
+      "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+      "link": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-top-1016-xml-mrss",
+      "published": "12 Dec 2026",
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-12T15:30:00+00:00"
     }
   ],
   "Food": []
