@@ -1,79 +1,93 @@
 {
   "Education": [
     {
-      "title": "There Is No Life That Cannot Be Successfully Prosecuted From the Right Angle",
-      "link": "https://coffeeandjunk.substack.com/p/position",
-      "published": "26 Jul 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-07-26T12:30:37+00:00"
+      "title": "A new window to the early universe (and aliens?)",
+      "link": "https://bigthink.com/13-8/james-webb-telescope",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T16:00:00+00:00"
     },
     {
-      "title": "Low Ego Is Not Thinking Less of Yourself",
-      "link": "https://coffeeandjunk.substack.com/p/low-ego",
-      "published": "12 Jul 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-07-12T12:32:08+00:00"
+      "title": "The cruelest people in Russian history",
+      "link": "https://bigthink.com/politics-current-affairs/worst-cruelest-people-russian-history",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T15:00:00+00:00"
     },
     {
-      "title": "I Cannot Quite Respect a Goodness That Refuses Effectiveness",
-      "link": "https://coffeeandjunk.substack.com/p/effective-hero",
-      "published": "21 Jun 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-06-21T12:31:15+00:00"
+      "title": "Mindfulness: New age craze or science-backed solution?",
+      "link": "https://bigthink.com/mind-brain/mindfulness-science",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T13:40:03+00:00"
     },
     {
-      "title": "The Kind of Happiness That Does Not Explain Itself",
-      "link": "https://coffeeandjunk.substack.com/p/unexplained-happiness",
-      "published": "17 May 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-05-17T12:30:00+00:00"
+      "title": "Big Tech and privacy: Apple flirts with the \"dark side\"",
+      "link": "https://bigthink.com/technology-innovation/big-tech-privacy-apple",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T13:00:00+00:00"
     },
     {
-      "title": "Some Absences Are Not Problems to Be Solved but Realities to Be Carried",
-      "link": "https://coffeeandjunk.substack.com/p/absence",
-      "published": "25 Jan 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-01-25T12:31:21+00:00"
+      "title": "What happens when two different respiratory viruses infect the same cell?",
+      "link": "https://bigthink.com/surprising-science/two-viruses-one-cell",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T07:35:26+00:00"
     }
   ],
   "Technology": [
     {
-      "title": "Publish amount from Comp Planning to multiple Pay Components in Employee Central",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/publish-amount-from-comp-planning-to-multiple-pay-components-in-employee/ba-p/14538170",
-      "published": "12 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-12T06:08:13+00:00"
-    },
-    {
-      "title": "Showing job relationship coverage in the SAP SuccessFactors org chart",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/showing-job-relationship-coverage-in-the-sap-successfactors-org-chart/ba-p/14532885",
-      "published": "11 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-11T05:41:25+00:00"
-    },
-    {
-      "title": "eSocial - Nota Técnica S-1.3 Nº 07/2026 - Fase 3 Concluída",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/esocial-nota-t%C3%A9cnica-s-1-3-n%C2%BA-07-2026-fase-3-conclu%C3%ADda/ba-p/14539633",
-      "published": "10 Dec 2026",
+      "title": "4 Ways AI Agents Are Changing Employee Development & Internal Mobility",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/4-ways-ai-agents-are-changing-employee-development-amp-internal-mobility/ba-p/14541333",
+      "published": "14 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-10T17:59:46+00:00"
+      "sort_date": "2026-12-14T14:22:36+00:00"
     },
     {
-      "title": "First and Last Day of Month in SuccessFactors Integration Center Using Only Calculated Fields",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/first-and-last-day-of-month-in-successfactors-integration-center-using-only/ba-p/14539553",
-      "published": "10 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-10T16:00:55+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors EC Time Off: Leave Clubbing Using Take Rules",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-ec-time-off-leave-clubbing-using-take-rules/ba-p/14539485",
-      "published": "10 Dec 2026",
+      "title": "Fixing Merit Proration Errors in SAP SuccessFactors Compensation",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/fixing-merit-proration-errors-in-sap-successfactors-compensation/ba-p/14538859",
+      "published": "14 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-10T13:00:10+00:00"
+      "sort_date": "2026-12-14T11:26:48+00:00"
+    },
+    {
+      "title": "Handling external LOA data in SuccessFactors Variable pay using custom employee History fields",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/handling-external-loa-data-in-successfactors-variable-pay-using-custom/ba-p/14539110",
+      "published": "14 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-14T11:24:36+00:00"
+    },
+    {
+      "title": "SAP SuccessFactors RBP Permissions Check for Compliance",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-successfactors-rbp-permissions-check-for-compliance/ba-p/14499433",
+      "published": "14 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-14T10:39:05+00:00"
+    },
+    {
+      "title": "How to hide an empty goal section?",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/how-to-hide-an-empty-goal-section/ba-p/14540859",
+      "published": "14 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-14T02:24:14+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "Tech Giants Want Your AI Context to Follow You Between Tools",
+      "link": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
+      "published": "14 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-14T15:00:00+00:00"
+    },
+    {
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "published": "14 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-14T14:50:19+00:00"
+    },
     {
       "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 12)",
       "link": "https://singularityhub.com/2026/12/12/this-weeks-awesome-tech-stories-from-around-the-web-through-december-12-2/",
@@ -94,57 +108,43 @@
       "published": "11 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-11T15:00:05+00:00"
-    },
-    {
-      "title": "ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology",
-      "link": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
-      "published": "10 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-10T15:00:00+00:00"
-    },
-    {
-      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-      "published": "09 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-09T17:05:25+00:00"
     }
   ],
   "News": [
     {
-      "title": "EU-Außenministertreffen planen neues Sanktionspaket",
-      "link": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+      "title": "Was sich im Mietrecht ändern soll - und was nicht",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
       "published": "14 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-14T01:14:17+01:00"
+      "sort_date": "2026-12-14T19:04:20+01:00"
     },
     {
-      "title": "Wie Chinas Eintritt in die WTO die Welt verändert hat",
-      "link": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-verändert-hat/a-80212953?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "13 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-13T20:11:00+00:00"
-    },
-    {
-      "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
-      "published": "13 Dec 2026",
+      "title": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
+      "published": "14 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-13T19:45:19+01:00"
+      "sort_date": "2026-12-14T18:56:55+01:00"
     },
     {
-      "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html",
-      "published": "13 Dec 2026",
+      "title": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+      "link": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+      "published": "14 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-13T17:29:04+01:00"
+      "sort_date": "2026-12-14T18:24:56+01:00"
     },
     {
-      "title": "Gadi Eisenkot will Verantwortung für 7. Oktober untersuchen lassen",
-      "link": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-für-7-oktober-untersuchen-lassen/a-80212658?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "13 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-13T16:56:00+00:00"
+      "title": "Marktbericht: DAX macht ein paar Punkte gut",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+      "published": "14 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-14T18:16:19+01:00"
+    },
+    {
+      "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
+      "published": "14 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-14T17:36:55+01:00"
     }
   ],
   "Food": []
