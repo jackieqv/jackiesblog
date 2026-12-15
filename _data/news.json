@@ -38,6 +38,27 @@
   ],
   "Technology": [
     {
+      "title": "“SUBTYPE CUSTOMIZING IS MISSING” AND \"RFC- ERROR: SUBTYPE DOESN'T EXIST\" ERRORS IN FIORI",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/subtype-customizing-is-missing-and-quot-rfc-error-subtype-doesn-t-exist/ba-p/14541848",
+      "published": "15 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-15T11:33:52+00:00"
+    },
+    {
+      "title": "SAP SuccessFactors RBP Permissions Check for Compliance",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-successfactors-rbp-permissions-check-for-compliance/ba-p/14541950",
+      "published": "15 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-15T09:43:37+00:00"
+    },
+    {
+      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for UK",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and/ba-p/14537370",
+      "published": "15 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-15T02:15:54+00:00"
+    },
+    {
       "title": "4 Ways AI Agents Are Changing Employee Development & Internal Mobility",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/4-ways-ai-agents-are-changing-employee-development-amp-internal-mobility/ba-p/14541333",
       "published": "14 Dec 2026",
@@ -45,35 +66,21 @@
       "sort_date": "2026-12-14T14:22:36+00:00"
     },
     {
-      "title": "Fixing Merit Proration Errors in SAP SuccessFactors Compensation",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/fixing-merit-proration-errors-in-sap-successfactors-compensation/ba-p/14538859",
-      "published": "14 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-14T11:26:48+00:00"
-    },
-    {
       "title": "Handling external LOA data in SuccessFactors Variable pay using custom employee History fields",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/handling-external-loa-data-in-successfactors-variable-pay-using-custom/ba-p/14539110",
       "published": "14 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-14T11:24:36+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors RBP Permissions Check for Compliance",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-successfactors-rbp-permissions-check-for-compliance/ba-p/14499433",
-      "published": "14 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-14T10:39:05+00:00"
-    },
-    {
-      "title": "How to hide an empty goal section?",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/how-to-hide-an-empty-goal-section/ba-p/14540859",
-      "published": "14 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-14T02:24:14+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice",
+      "link": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/",
+      "published": "15 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-15T15:00:00+00:00"
+    },
     {
       "title": "Tech Giants Want Your AI Context to Follow You Between Tools",
       "link": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
@@ -101,50 +108,43 @@
       "published": "11 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-11T16:15:03+00:00"
-    },
-    {
-      "title": "AI Might Be Skewing Intelligence Analysts’ Thinking",
-      "link": "https://singularityhub.com/2026/12/11/ai-might-be-skewing-intelligence-analysts-thinking/",
-      "published": "11 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-11T15:00:05+00:00"
     }
   ],
   "News": [
     {
-      "title": "Was sich im Mietrecht ändern soll - und was nicht",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
-      "published": "14 Dec 2026",
+      "title": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
+      "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
+      "published": "15 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-14T19:04:20+01:00"
+      "sort_date": "2026-12-15T15:07:27+01:00"
     },
     {
-      "title": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
-      "published": "14 Dec 2026",
+      "title": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
+      "link": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
+      "published": "15 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-14T18:56:55+01:00"
+      "sort_date": "2026-12-15T15:01:08+01:00"
     },
     {
-      "title": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-      "link": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-      "published": "14 Dec 2026",
+      "title": "76 Vorschläge zum Umbau des Gesundheitssystems - was Experten raten",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html",
+      "published": "15 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-14T18:24:56+01:00"
+      "sort_date": "2026-12-15T14:41:01+01:00"
     },
     {
-      "title": "Marktbericht: DAX macht ein paar Punkte gut",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
-      "published": "14 Dec 2026",
+      "title": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
+      "published": "15 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-14T18:16:19+01:00"
+      "sort_date": "2026-12-15T14:14:03+01:00"
     },
     {
-      "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
-      "published": "14 Dec 2026",
+      "title": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+      "published": "15 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-14T17:36:55+01:00"
+      "sort_date": "2026-12-15T14:02:35+01:00"
     }
   ],
   "Food": []
