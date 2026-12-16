@@ -75,6 +75,13 @@
   ],
   "Science": [
     {
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "published": "16 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-16T14:55:43+00:00"
+    },
+    {
       "title": "These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice",
       "link": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/",
       "published": "15 Dec 2026",
@@ -101,50 +108,43 @@
       "published": "12 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-12T15:00:00+00:00"
-    },
-    {
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "published": "11 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-11T16:15:03+00:00"
     }
   ],
   "News": [
     {
-      "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
-      "link": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
+      "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
       "published": "16 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T09:14:11+01:00"
+      "sort_date": "2026-12-16T19:37:22+01:00"
     },
     {
-      "title": "Thailand nimmt Abschied von früherer Königin Sirikit",
-      "link": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
+      "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
+      "link": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
       "published": "16 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T09:11:38+01:00"
+      "sort_date": "2026-12-16T18:43:45+01:00"
     },
     {
-      "title": "Sparen fürs Alter: Das bietet der ETF-Markt",
-      "link": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
+      "title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
       "published": "16 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T08:31:18+01:00"
+      "sort_date": "2026-12-16T18:25:32+01:00"
     },
     {
-      "title": "News kompakt: Trump empfängt Xi Jinping zum Abendessen",
-      "link": "https://www.dw.com/de/news-kompakt-trump-empfängt-xi-jinping-zum-abendessen/a-80235613?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "16 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-16T08:00:00+00:00"
-    },
-    {
-      "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
-      "link": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html",
+      "title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
       "published": "16 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T07:59:37+01:00"
+      "sort_date": "2026-12-16T18:15:11+01:00"
+    },
+    {
+      "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
+      "published": "16 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-16T17:31:34+01:00"
     }
   ],
   "Food": []
