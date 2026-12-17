@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "Multiple Employment, Concurrent Employment & Global Assignment in SAP SuccessFactors Story Reporting",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/multiple-employment-concurrent-employment-amp-global-assignment-in-sap/ba-p/14542078",
+      "published": "16 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-16T19:38:21+00:00"
+    },
+    {
       "title": "“SUBTYPE CUSTOMIZING IS MISSING” AND \"RFC- ERROR: SUBTYPE DOESN'T EXIST\" ERRORS IN FIORI",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/subtype-customizing-is-missing-and-quot-rfc-error-subtype-doesn-t-exist/ba-p/14541848",
       "published": "15 Dec 2026",
@@ -64,13 +71,6 @@
       "published": "14 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-12-14T14:22:36+00:00"
-    },
-    {
-      "title": "Handling external LOA data in SuccessFactors Variable pay using custom employee History fields",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/handling-external-loa-data-in-successfactors-variable-pay-using-custom/ba-p/14539110",
-      "published": "14 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-14T11:24:36+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-      "published": "16 Dec 2026",
+      "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+      "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+      "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T19:37:22+01:00"
+      "sort_date": "2026-12-17T01:40:22+01:00"
     },
     {
-      "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-      "link": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-      "published": "16 Dec 2026",
+      "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+      "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T18:43:45+01:00"
+      "sort_date": "2026-12-17T01:12:23+01:00"
     },
     {
-      "title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
-      "published": "16 Dec 2026",
+      "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+      "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T18:25:32+01:00"
+      "sort_date": "2026-12-17T00:29:23+01:00"
     },
     {
-      "title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-      "published": "16 Dec 2026",
+      "title": "UN-Soldaten bei israelischem Beschuss getötet",
+      "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+      "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T18:15:11+01:00"
+      "sort_date": "2026-12-17T00:08:28+01:00"
     },
     {
-      "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
+      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
       "published": "16 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T17:31:34+01:00"
+      "sort_date": "2026-12-16T22:37:14+01:00"
     }
   ],
   "Food": []
