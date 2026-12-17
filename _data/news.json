@@ -38,6 +38,20 @@
   ],
   "Technology": [
     {
+      "title": "SmartRecruiters: How to Map Standard Gender field from SmartRecruiters to SuccessFactors",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/smartrecruiters-how-to-map-standard-gender-field-from-smartrecruiters-to/ba-p/14543241",
+      "published": "17 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-17T18:06:05+00:00"
+    },
+    {
+      "title": "SAP's Acquisition of TechWolf: From Skills Intelligence to AI-Powered Workforce Transformation",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-s-acquisition-of-techwolf-from-skills-intelligence-to-ai-powered/ba-p/14541064",
+      "published": "17 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-17T18:02:43+00:00"
+    },
+    {
       "title": "Oman WPS File Not Generating for an Expatriate Employee? Check the Nationality Field",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/oman-wps-file-not-generating-for-an-expatriate-employee-check-the/ba-p/14544018",
       "published": "17 Dec 2026",
@@ -57,20 +71,6 @@
       "published": "16 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-16T19:38:21+00:00"
-    },
-    {
-      "title": "“SUBTYPE CUSTOMIZING IS MISSING” AND \"RFC- ERROR: SUBTYPE DOESN'T EXIST\" ERRORS IN FIORI",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/subtype-customizing-is-missing-and-quot-rfc-error-subtype-doesn-t-exist/ba-p/14541848",
-      "published": "15 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-15T11:33:52+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors RBP Permissions Check for Compliance",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-successfactors-rbp-permissions-check-for-compliance/ba-p/14541950",
-      "published": "15 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-15T09:43:37+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Marktbericht: DAX auf Erholungskurs",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+      "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
+      "link": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T18:11:04+01:00"
+      "sort_date": "2026-12-17T22:27:17+01:00"
     },
     {
-      "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+      "title": "Guterres-Nachfolge: Wie aus einem geordneten Prozess ein Krimi wurde",
+      "link": "https://www.dw.com/de/guterres-nachfolge-wie-aus-einem-geordneten-prozess-ein-krimi-wurde/a-80254828?maca=de-rss-de-top-1016-xml-mrss",
       "published": "17 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T17:56:20+01:00"
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-17T20:58:00+00:00"
     },
     {
-      "title": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-      "link": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
+      "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+      "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T17:34:16+01:00"
+      "sort_date": "2026-12-17T20:22:08+01:00"
     },
     {
-      "title": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
+      "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T16:42:58+01:00"
+      "sort_date": "2026-12-17T19:31:39+01:00"
     },
     {
-      "title": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
-      "link": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+      "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T16:08:29+01:00"
+      "sort_date": "2026-12-17T19:30:17+01:00"
     }
   ],
   "Food": []
