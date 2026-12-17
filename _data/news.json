@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for US",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and/ba-p/14535867",
+      "published": "17 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-17T06:13:12+00:00"
+    },
+    {
       "title": "Multiple Employment, Concurrent Employment & Global Assignment in SAP SuccessFactors Story Reporting",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/multiple-employment-concurrent-employment-amp-global-assignment-in-sap/ba-p/14542078",
       "published": "16 Dec 2026",
@@ -64,13 +71,6 @@
       "published": "15 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-12-15T02:15:54+00:00"
-    },
-    {
-      "title": "4 Ways AI Agents Are Changing Employee Development & Internal Mobility",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/4-ways-ai-agents-are-changing-employee-development-amp-internal-mobility/ba-p/14541333",
-      "published": "14 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-14T14:22:36+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-      "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+      "title": "Schwesig stellt sich hinter Koalition und Kanzler",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T01:40:22+01:00"
+      "sort_date": "2026-12-17T10:08:27+01:00"
     },
     {
-      "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-      "link": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+      "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T01:12:23+01:00"
+      "sort_date": "2026-12-17T08:27:17+01:00"
     },
     {
-      "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+      "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T00:29:23+01:00"
+      "sort_date": "2026-12-17T08:19:47+01:00"
     },
     {
-      "title": "UN-Soldaten bei israelischem Beschuss getötet",
-      "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+      "title": "Bundestag stimmt über Änderungen im Mietrecht ab",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T00:08:28+01:00"
+      "sort_date": "2026-12-17T07:53:26+01:00"
     },
     {
-      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
-      "published": "16 Dec 2026",
+      "title": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+      "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-16T22:37:14+01:00"
+      "sort_date": "2026-12-17T07:47:59+01:00"
     }
   ],
   "Food": []
