@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "Oman WPS File Not Generating for an Expatriate Employee? Check the Nationality Field",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/oman-wps-file-not-generating-for-an-expatriate-employee-check-the/ba-p/14544018",
+      "published": "17 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-17T12:33:44+00:00"
+    },
+    {
       "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for US",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and/ba-p/14535867",
       "published": "17 Dec 2026",
@@ -64,16 +71,16 @@
       "published": "15 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-12-15T09:43:37+00:00"
-    },
-    {
-      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for UK",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and/ba-p/14537370",
-      "published": "15 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-15T02:15:54+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "The Brain May Be Running Algorithms Mathematicians Invented Decades Ago",
+      "link": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
+      "published": "17 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-17T15:00:00+00:00"
+    },
     {
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
       "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
@@ -101,50 +108,43 @@
       "published": "14 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-14T14:50:19+00:00"
-    },
-    {
-      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 12)",
-      "link": "https://singularityhub.com/2026/12/12/this-weeks-awesome-tech-stories-from-around-the-web-through-december-12-2/",
-      "published": "12 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-12T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Schwesig stellt sich hinter Koalition und Kanzler",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
-      "published": "17 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T10:08:27+01:00"
-    },
-    {
-      "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
-      "published": "17 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T08:27:17+01:00"
-    },
-    {
-      "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html",
-      "published": "17 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T08:19:47+01:00"
-    },
-    {
-      "title": "Bundestag stimmt über Änderungen im Mietrecht ab",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-      "published": "17 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T07:53:26+01:00"
-    },
-    {
-      "title": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+      "title": "Marktbericht: DAX auf Erholungskurs",
       "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
       "published": "17 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T07:47:59+01:00"
+      "sort_date": "2026-12-17T18:11:04+01:00"
+    },
+    {
+      "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+      "published": "17 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-17T17:56:20+01:00"
+    },
+    {
+      "title": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
+      "link": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
+      "published": "17 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-17T17:34:16+01:00"
+    },
+    {
+      "title": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
+      "published": "17 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-17T16:42:58+01:00"
+    },
+    {
+      "title": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
+      "link": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+      "published": "17 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-17T16:08:29+01:00"
     }
   ],
   "Food": []
