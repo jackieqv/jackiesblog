@@ -75,6 +75,20 @@
   ],
   "Science": [
     {
+      "title": "New Machine-Resistant Font Confounds AI Crawlers to Help Protect Creative Work",
+      "link": "https://singularityhub.com/2026/12/18/new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work/",
+      "published": "18 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "title": "Why Does Nature Rhyme?",
+      "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "published": "18 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-18T14:37:27+00:00"
+    },
+    {
       "title": "The Brain May Be Running Algorithms Mathematicians Invented Decades Ago",
       "link": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
       "published": "17 Dec 2026",
@@ -94,57 +108,43 @@
       "published": "15 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-15T15:00:00+00:00"
-    },
-    {
-      "title": "Tech Giants Want Your AI Context to Follow You Between Tools",
-      "link": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
-      "published": "14 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-14T15:00:00+00:00"
-    },
-    {
-      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "published": "14 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-14T14:50:19+00:00"
     }
   ],
   "News": [
     {
-      "title": "Bundesrat beschließt Plan zur Prüfung eines AfD-Verbotsverfahrens",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
+      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T12:50:40+01:00"
+      "sort_date": "2026-12-18T20:25:47+01:00"
     },
     {
-      "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
+      "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T12:30:51+01:00"
+      "sort_date": "2026-12-18T19:53:05+01:00"
     },
     {
-      "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
+      "title": "Deutsche Handballerinnen erreichen EM-Finale",
+      "link": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T11:23:08+01:00"
+      "sort_date": "2026-12-18T19:34:45+01:00"
     },
     {
-      "title": "Juden in Australien \"fortbestehend\" in Gefahr",
-      "link": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "18 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-18T11:17:00+00:00"
-    },
-    {
-      "title": "Marktbericht: DAX startet gemächlich in den Tag",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+      "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
+      "link": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T11:10:01+01:00"
+      "sort_date": "2026-12-18T18:54:31+01:00"
+    },
+    {
+      "title": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+      "link": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+      "published": "18 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-18T18:22:37+01:00"
     }
   ],
   "Food": []
