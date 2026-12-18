@@ -38,6 +38,20 @@
   ],
   "Technology": [
     {
+      "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration/ba-p/14536174",
+      "published": "18 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-18T05:49:39+00:00"
+    },
+    {
+      "title": "Is the future of SAP SuccessFactors AI moving from Agentic AI to Skill-Based AI?",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/is-the-future-of-sap-successfactors-ai-moving-from-agentic-ai-to-skill/ba-p/14544449",
+      "published": "18 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-18T05:25:21+00:00"
+    },
+    {
       "title": "SmartRecruiters: How to Map Standard Gender field from SmartRecruiters to SuccessFactors",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/smartrecruiters-how-to-map-standard-gender-field-from-smartrecruiters-to/ba-p/14543241",
       "published": "17 Dec 2026",
@@ -57,20 +71,6 @@
       "published": "17 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-17T12:33:44+00:00"
-    },
-    {
-      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for US",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and/ba-p/14535867",
-      "published": "17 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-17T06:13:12+00:00"
-    },
-    {
-      "title": "Multiple Employment, Concurrent Employment & Global Assignment in SAP SuccessFactors Story Reporting",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/multiple-employment-concurrent-employment-amp-global-assignment-in-sap/ba-p/14542078",
-      "published": "16 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-16T19:38:21+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+      "title": "Bundesrat beschließt Plan zur Prüfung eines AfD-Verbotsverfahrens",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T05:00:39+01:00"
+      "sort_date": "2026-12-18T12:50:40+01:00"
     },
     {
-      "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
+      "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
+      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T04:51:55+01:00"
+      "sort_date": "2026-12-18T12:30:51+01:00"
     },
     {
-      "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+      "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T03:03:27+01:00"
+      "sort_date": "2026-12-18T11:23:08+01:00"
     },
     {
-      "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+      "title": "Juden in Australien \"fortbestehend\" in Gefahr",
+      "link": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-top-1016-xml-mrss",
+      "published": "18 Dec 2026",
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-18T11:17:00+00:00"
+    },
+    {
+      "title": "Marktbericht: DAX startet gemächlich in den Tag",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
       "published": "18 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-18T01:07:46+01:00"
-    },
-    {
-      "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-      "link": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
-      "published": "17 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-17T22:27:17+01:00"
+      "sort_date": "2026-12-18T11:10:01+01:00"
     }
   ],
   "Food": []
