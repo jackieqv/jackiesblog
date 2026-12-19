@@ -112,6 +112,20 @@
   ],
   "News": [
     {
+      "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+      "published": "19 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-19T21:11:20+01:00"
+    },
+    {
+      "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+      "published": "19 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-19T21:06:45+01:00"
+    },
+    {
       "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
       "published": "19 Dec 2026",
@@ -131,20 +145,6 @@
       "published": "19 Dec 2026",
       "source": "Deutsche Welle: DW.com Themen des Tages",
       "sort_date": "2026-12-19T18:05:00+00:00"
-    },
-    {
-      "title": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
-      "published": "19 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-19T17:08:54+01:00"
-    },
-    {
-      "title": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
-      "published": "19 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-19T16:53:12+01:00"
     }
   ],
   "Food": []
