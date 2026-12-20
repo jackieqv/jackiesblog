@@ -112,6 +112,20 @@
   ],
   "News": [
     {
+      "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "published": "20 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-20T03:36:21+01:00"
+    },
+    {
+      "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+      "published": "20 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-20T02:08:18+01:00"
+    },
+    {
       "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
       "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
       "published": "19 Dec 2026",
@@ -131,20 +145,6 @@
       "published": "19 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-12-19T19:11:38+01:00"
-    },
-    {
-      "title": "Bayern: Neue Doppelspitze der Freien Wähler",
-      "link": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
-      "published": "19 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-19T18:23:07+01:00"
-    },
-    {
-      "title": "Steinmeier nach Breitscheidplatz-Anschlag: Der Staat hat versagt",
-      "link": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "19 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-19T18:05:00+00:00"
     }
   ],
   "Food": []
