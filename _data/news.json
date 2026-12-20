@@ -112,6 +112,20 @@
   ],
   "News": [
     {
+      "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+      "published": "20 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-20T21:43:17+01:00"
+    },
+    {
+      "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+      "published": "20 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-20T18:01:32+01:00"
+    },
+    {
       "title": "Wie ein deutscher Notfallsanitäter Kinder aus der Ukraine evakuiert",
       "link": "https://www.dw.com/de/wie-ein-deutscher-notfallsanitäter-kinder-aus-der-ukraine-evakuiert/a-80134172?maca=de-rss-de-top-1016-xml-mrss",
       "published": "20 Dec 2026",
@@ -131,20 +145,6 @@
       "published": "20 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-12-20T13:38:56+01:00"
-    },
-    {
-      "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
-      "published": "20 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-20T13:21:16+01:00"
-    },
-    {
-      "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
-      "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
-      "published": "20 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-20T12:20:24+01:00"
     }
   ],
   "Food": []
