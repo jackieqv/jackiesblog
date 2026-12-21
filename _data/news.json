@@ -38,6 +38,20 @@
   ],
   "Technology": [
     {
+      "title": "HCM Brasil - Licença paternidade: Teto para reembolso INSS e rubricas de complemento",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-licen%C3%A7a-paternidade-teto-para-reembolso-inss-e-rubricas-de/ba-p/14545751",
+      "published": "21 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-21T13:23:52+00:00"
+    },
+    {
+      "title": "SAP SuccessFactors Story Reports: Understanding Scope Filter Visibility in Edit and View Modes",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-story-reports-understanding-scope-filter-visibility-in/ba-p/14545527",
+      "published": "21 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-21T12:47:02+00:00"
+    },
+    {
       "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration/ba-p/14536174",
       "published": "18 Dec 2026",
@@ -57,20 +71,6 @@
       "published": "17 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-17T18:06:05+00:00"
-    },
-    {
-      "title": "SAP's Acquisition of TechWolf: From Skills Intelligence to AI-Powered Workforce Transformation",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-s-acquisition-of-techwolf-from-skills-intelligence-to-ai-powered/ba-p/14541064",
-      "published": "17 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-17T18:02:43+00:00"
-    },
-    {
-      "title": "Oman WPS File Not Generating for an Expatriate Employee? Check the Nationality Field",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/oman-wps-file-not-generating-for-an-expatriate-employee-check-the/ba-p/14544018",
-      "published": "17 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-17T12:33:44+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
-      "link": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
+      "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+      "link": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "published": "21 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T05:00:14+01:00"
+      "sort_date": "2026-12-21T14:45:29+01:00"
     },
     {
-      "title": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
+      "title": "Telekom plant riesiges KI-Rechenzentrum",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
       "published": "21 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T04:21:00+01:00"
+      "sort_date": "2026-12-21T14:45:06+01:00"
     },
     {
-      "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
-      "link": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
+      "title": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
       "published": "21 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T03:27:05+01:00"
+      "sort_date": "2026-12-21T14:44:44+01:00"
     },
     {
-      "title": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+      "title": "Serbiens Ex-Regierungschef Vucevic festgenommen",
+      "link": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646?maca=de-rss-de-top-1016-xml-mrss",
       "published": "21 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T02:15:00+01:00"
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-21T14:07:00+00:00"
     },
     {
-      "title": "Brisante Wende im griechischen Abhörskandal",
-      "link": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+      "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+      "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
       "published": "21 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T01:58:49+01:00"
+      "sort_date": "2026-12-21T13:26:40+01:00"
     }
   ],
   "Food": []
