@@ -38,42 +38,56 @@
   ],
   "Technology": [
     {
+      "title": "HCM Brasil - Entrega da Nota Técnica S-1.3 Nº 08/2026 do eSocial",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-entrega-da-nota-t%C3%A9cnica-s-1-3-n%C2%BA-08-2026-do-esocial/ba-p/14545958",
+      "published": "21 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-21T18:05:04+00:00"
+    },
+    {
+      "title": "SAP SuccessFactors Pmgm & Compensation: averaging quarterly PM ratings with MDF & Integration Center",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-pmgm-amp-compensation-averaging-quarterly-pm-ratings/ba-p/14545077",
+      "published": "21 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-21T17:45:45+00:00"
+    },
+    {
+      "title": "Automating Job Application Disqualification Status Updates in SAP SuccessFactors Using SAP CPI",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/automating-job-application-disqualification-status-updates-in-sap/ba-p/14545255",
+      "published": "21 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-21T17:42:50+00:00"
+    },
+    {
+      "title": "Automatic Supervisor Synchronization in SAP SuccessFactors Employee Central Position Management",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/automatic-supervisor-synchronization-in-sap-successfactors-employee-central/ba-p/14545682",
+      "published": "21 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-21T17:41:09+00:00"
+    },
+    {
       "title": "HCM Brasil - Licença paternidade: Teto para reembolso INSS e rubricas de complemento",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-licen%C3%A7a-paternidade-teto-para-reembolso-inss-e-rubricas-de/ba-p/14545751",
       "published": "21 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-12-21T13:23:52+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors Story Reports: Understanding Scope Filter Visibility in Edit and View Modes",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-story-reports-understanding-scope-filter-visibility-in/ba-p/14545527",
-      "published": "21 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-21T12:47:02+00:00"
-    },
-    {
-      "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration/ba-p/14536174",
-      "published": "18 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-18T05:49:39+00:00"
-    },
-    {
-      "title": "Is the future of SAP SuccessFactors AI moving from Agentic AI to Skill-Based AI?",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/is-the-future-of-sap-successfactors-ai-moving-from-agentic-ai-to-skill/ba-p/14544449",
-      "published": "18 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-18T05:25:21+00:00"
-    },
-    {
-      "title": "SmartRecruiters: How to Map Standard Gender field from SmartRecruiters to SuccessFactors",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/smartrecruiters-how-to-map-standard-gender-field-from-smartrecruiters-to/ba-p/14543241",
-      "published": "17 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-17T18:06:05+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "published": "21 Dec 2026",
+      "source": "Quanta Magazine",
+      "sort_date": "2026-12-21T16:25:56+00:00"
+    },
+    {
+      "title": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
+      "link": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+      "published": "21 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-21T15:00:00+00:00"
+    },
     {
       "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 19)",
       "link": "https://singularityhub.com/2026/12/19/this-weeks-awesome-tech-stories-from-around-the-web-through-december-19-2/",
@@ -94,57 +108,43 @@
       "published": "18 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-18T14:37:27+00:00"
-    },
-    {
-      "title": "The Brain May Be Running Algorithms Mathematicians Invented Decades Ago",
-      "link": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
-      "published": "17 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-      "published": "16 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-16T14:55:43+00:00"
     }
   ],
   "News": [
     {
-      "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-      "link": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
       "published": "21 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T14:45:29+01:00"
+      "sort_date": "2026-12-21T22:55:27+01:00"
     },
     {
-      "title": "Telekom plant riesiges KI-Rechenzentrum",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
       "published": "21 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T14:45:06+01:00"
+      "sort_date": "2026-12-21T21:51:23+01:00"
     },
     {
-      "title": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
-      "published": "21 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T14:44:44+01:00"
-    },
-    {
-      "title": "Serbiens Ex-Regierungschef Vucevic festgenommen",
-      "link": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646?maca=de-rss-de-top-1016-xml-mrss",
+      "title": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+      "link": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-top-1016-xml-mrss",
       "published": "21 Dec 2026",
       "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-21T14:07:00+00:00"
+      "sort_date": "2026-12-21T20:38:00+00:00"
     },
     {
-      "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-      "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+      "title": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+      "link": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
       "published": "21 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T13:26:40+01:00"
+      "sort_date": "2026-12-21T20:20:02+01:00"
+    },
+    {
+      "title": "Marktbericht: Klares Plus zum Wochenstart",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+      "published": "21 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-21T18:33:03+01:00"
     }
   ],
   "Food": []
