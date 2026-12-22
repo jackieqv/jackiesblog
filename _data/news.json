@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "PM form not transferring to new manager in SuccessFactors? How to fix it",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/pm-form-not-transferring-to-new-manager-in-successfactors-how-to-fix-it/ba-p/14546192",
+      "published": "22 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-22T10:34:37+00:00"
+    },
+    {
       "title": "HCM Brasil - Entrega da Nota Técnica S-1.3 Nº 08/2026 do eSocial",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-entrega-da-nota-t%C3%A9cnica-s-1-3-n%C2%BA-08-2026-do-esocial/ba-p/14545958",
       "published": "21 Dec 2026",
@@ -64,13 +71,6 @@
       "published": "21 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-21T17:41:09+00:00"
-    },
-    {
-      "title": "HCM Brasil - Licença paternidade: Teto para reembolso INSS e rubricas de complemento",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-licen%C3%A7a-paternidade-teto-para-reembolso-inss-e-rubricas-de/ba-p/14545751",
-      "published": "21 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-21T13:23:52+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+      "title": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
       "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T02:36:04+01:00"
+      "sort_date": "2026-12-22T14:29:00+01:00"
     },
     {
-      "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+      "title": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
       "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T02:22:36+01:00"
+      "sort_date": "2026-12-22T14:19:58+01:00"
     },
     {
-      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
-      "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
-      "published": "21 Dec 2026",
+      "title": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
+      "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T22:55:27+01:00"
+      "sort_date": "2026-12-22T14:16:39+01:00"
     },
     {
-      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-      "published": "21 Dec 2026",
+      "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
+      "link": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
+      "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-21T21:51:23+01:00"
+      "sort_date": "2026-12-22T13:28:56+01:00"
     },
     {
-      "title": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-      "link": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "21 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-21T20:38:00+00:00"
+      "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+      "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+      "published": "22 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-22T12:47:00+01:00"
     }
   ],
   "Food": []
