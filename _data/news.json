@@ -1,39 +1,39 @@
 {
   "Education": [
     {
-      "title": "A new window to the early universe (and aliens?)",
-      "link": "https://bigthink.com/13-8/james-webb-telescope",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T16:00:00+00:00"
+      "title": "There Is No Life That Cannot Be Successfully Prosecuted From the Right Angle",
+      "link": "https://coffeeandjunk.substack.com/p/position",
+      "published": "26 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-26T12:30:37+00:00"
     },
     {
-      "title": "The cruelest people in Russian history",
-      "link": "https://bigthink.com/politics-current-affairs/worst-cruelest-people-russian-history",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T15:00:00+00:00"
+      "title": "Low Ego Is Not Thinking Less of Yourself",
+      "link": "https://coffeeandjunk.substack.com/p/low-ego",
+      "published": "12 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-12T12:32:08+00:00"
     },
     {
-      "title": "Mindfulness: New age craze or science-backed solution?",
-      "link": "https://bigthink.com/mind-brain/mindfulness-science",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:40:03+00:00"
+      "title": "I Cannot Quite Respect a Goodness That Refuses Effectiveness",
+      "link": "https://coffeeandjunk.substack.com/p/effective-hero",
+      "published": "21 Jun 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-06-21T12:31:15+00:00"
     },
     {
-      "title": "Big Tech and privacy: Apple flirts with the \"dark side\"",
-      "link": "https://bigthink.com/technology-innovation/big-tech-privacy-apple",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:00:00+00:00"
+      "title": "The Kind of Happiness That Does Not Explain Itself",
+      "link": "https://coffeeandjunk.substack.com/p/unexplained-happiness",
+      "published": "17 May 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-05-17T12:30:00+00:00"
     },
     {
-      "title": "What happens when two different respiratory viruses infect the same cell?",
-      "link": "https://bigthink.com/surprising-science/two-viruses-one-cell",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T07:35:26+00:00"
+      "title": "Some Absences Are Not Problems to Be Solved but Realities to Be Carried",
+      "link": "https://coffeeandjunk.substack.com/p/absence",
+      "published": "25 Jan 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-01-25T12:31:21+00:00"
     }
   ],
   "Technology": [
@@ -75,6 +75,13 @@
   ],
   "Science": [
     {
+      "title": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
+      "link": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/",
+      "published": "22 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-22T15:00:00+00:00"
+    },
+    {
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
       "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "published": "21 Dec 2026",
@@ -101,50 +108,43 @@
       "published": "18 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "title": "Why Does Nature Rhyme?",
-      "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-      "published": "18 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-18T14:37:27+00:00"
     }
   ],
   "News": [
     {
-      "title": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-      "link": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
+      "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
       "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T14:29:00+01:00"
+      "sort_date": "2026-12-22T19:54:11+01:00"
     },
     {
-      "title": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
+      "title": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
       "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T14:19:58+01:00"
+      "sort_date": "2026-12-22T19:40:59+01:00"
     },
     {
-      "title": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
+      "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
       "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T14:16:39+01:00"
+      "sort_date": "2026-12-22T19:40:44+01:00"
     },
     {
-      "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-      "link": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
+      "title": "Nach Explosion in Serbien: Wie sicher ist Polens TNT-Produktion?",
+      "link": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-top-1016-xml-mrss",
       "published": "22 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T13:28:56+01:00"
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-22T18:45:00+00:00"
     },
     {
-      "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-      "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+      "title": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
       "published": "22 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T12:47:00+01:00"
+      "sort_date": "2026-12-22T18:43:20+01:00"
     }
   ],
   "Food": []
