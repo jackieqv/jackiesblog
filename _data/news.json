@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "The 2027 SAP SuccessFactors Cutover Playbook: Planning Around May 14, May 21, and November 12, 2027",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/the-2027-sap-successfactors-cutover-playbook-planning-around-may-14-may-21/ba-p/14547138",
+      "published": "23 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-23T09:10:59+00:00"
+    },
+    {
       "title": "PM form not transferring to new manager in SuccessFactors? How to fix it",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/pm-form-not-transferring-to-new-manager-in-successfactors-how-to-fix-it/ba-p/14546192",
       "published": "22 Dec 2026",
@@ -64,13 +71,6 @@
       "published": "21 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-21T17:42:50+00:00"
-    },
-    {
-      "title": "Automatic Supervisor Synchronization in SAP SuccessFactors Employee Central Position Management",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/automatic-supervisor-synchronization-in-sap-successfactors-employee-central/ba-p/14545682",
-      "published": "21 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-21T17:41:09+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-      "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+      "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
       "published": "23 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-23T01:44:05+01:00"
+      "sort_date": "2026-12-23T10:12:13+01:00"
     },
     {
-      "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-      "published": "22 Dec 2026",
+      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+      "link": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
+      "published": "23 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T19:54:11+01:00"
+      "sort_date": "2026-12-23T09:53:41+01:00"
     },
     {
-      "title": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
-      "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
-      "published": "22 Dec 2026",
+      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+      "published": "23 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T19:40:59+01:00"
+      "sort_date": "2026-12-23T08:39:06+01:00"
     },
     {
-      "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
-      "published": "22 Dec 2026",
+      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
+      "published": "23 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-22T19:40:44+01:00"
+      "sort_date": "2026-12-23T08:36:12+01:00"
     },
     {
-      "title": "Nach Explosion in Serbien: Wie sicher ist Polens TNT-Produktion?",
-      "link": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "22 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-22T18:45:00+00:00"
+      "title": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
+      "link": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html",
+      "published": "23 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-23T08:03:37+01:00"
     }
   ],
   "Food": []
