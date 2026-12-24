@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "SAP SuccessFactors Total Rewards Statement: A Practical Setup and Release Guide",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-total-rewards-statement-a-practical-setup-and-release/ba-p/14546200",
+      "published": "24 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-24T08:22:21+00:00"
+    },
+    {
       "title": "HCM Brasil: Evento online da SAP sobre a nova ferramenta de validação do Informe de Rendimentos",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-evento-online-da-sap-sobre-a-nova-ferramenta-de-valida%C3%A7%C3%A3o-do/ba-p/14547274",
       "published": "23 Dec 2026",
@@ -64,13 +71,6 @@
       "published": "23 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-23T09:10:59+00:00"
-    },
-    {
-      "title": "PM form not transferring to new manager in SuccessFactors? How to fix it",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/pm-form-not-transferring-to-new-manager-in-successfactors-how-to-fix-it/ba-p/14546192",
-      "published": "22 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-22T10:34:37+00:00"
     }
   ],
   "Science": [
@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
-      "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+      "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
       "published": "24 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-24T01:57:06+01:00"
+      "sort_date": "2026-12-24T10:39:57+01:00"
     },
     {
-      "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+      "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
       "published": "24 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-24T00:01:20+01:00"
+      "sort_date": "2026-12-24T10:24:41+01:00"
     },
     {
-      "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-      "published": "23 Dec 2026",
+      "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+      "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+      "published": "24 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-23T23:45:50+01:00"
+      "sort_date": "2026-12-24T09:48:06+01:00"
     },
     {
-      "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-      "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
-      "published": "23 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-23T21:53:25+01:00"
-    },
-    {
-      "title": "Eine neue Polizei für Gaza - und viele offene Fragen",
-      "link": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "23 Dec 2026",
+      "title": "UN bestätigen Catherine Pollard als Übergangschefin",
+      "link": "https://www.dw.com/de/un-bestätigen-catherine-pollard-als-übergangschefin/a-80291294?maca=de-rss-de-top-1016-xml-mrss",
+      "published": "24 Dec 2026",
       "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-23T19:38:00+00:00"
+      "sort_date": "2026-12-24T09:36:00+00:00"
+    },
+    {
+      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
+      "link": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+      "published": "24 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-24T09:03:46+01:00"
     }
   ],
   "Food": []
