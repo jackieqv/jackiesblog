@@ -38,6 +38,27 @@
   ],
   "Technology": [
     {
+      "title": "Employee data replication issue",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/employee-data-replication-issue/ba-p/14449861",
+      "published": "24 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-24T17:02:33+00:00"
+    },
+    {
+      "title": "PM form not transferring to new manager in SuccessFactors? How to fix it",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/pm-form-not-transferring-to-new-manager-in-successfactors-how-to-fix-it/ba-p/14546201",
+      "published": "24 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-24T10:46:52+00:00"
+    },
+    {
+      "title": "Showing Only Vacant Positions in the Job Requisition Position Dropdown Using Field Criteria",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/showing-only-vacant-positions-in-the-job-requisition-position-dropdown/ba-p/14532819",
+      "published": "24 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-24T10:21:39+00:00"
+    },
+    {
       "title": "SAP SuccessFactors Total Rewards Statement: A Practical Setup and Release Guide",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-total-rewards-statement-a-practical-setup-and-release/ba-p/14546200",
       "published": "24 Dec 2026",
@@ -50,30 +71,16 @@
       "published": "23 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-12-23T16:54:53+00:00"
-    },
-    {
-      "title": "SAP SuccessFactors Onboarding 2.0: Resolving the \"Unknown\" Candidate Name Issue",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-onboarding-2-0-resolving-the-quot-unknown-quot-candidate/ba-p/14546637",
-      "published": "23 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-23T14:55:52+00:00"
-    },
-    {
-      "title": "Changing Login Method from PWD to SSO at Hire for Onboarding Users via ISC and Integration Center",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/changing-login-method-from-pwd-to-sso-at-hire-for-onboarding-users-via-isc/ba-p/14547164",
-      "published": "23 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-23T11:59:22+00:00"
-    },
-    {
-      "title": "The 2027 SAP SuccessFactors Cutover Playbook: Planning Around May 14, May 21, and November 12, 2027",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/the-2027-sap-successfactors-cutover-playbook-planning-around-may-14-may-21/ba-p/14547138",
-      "published": "23 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-23T09:10:59+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers",
+      "link": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/",
+      "published": "24 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-24T15:00:00+00:00"
+    },
     {
       "title": "The Year Mathematics Changed Forever",
       "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
@@ -101,50 +108,43 @@
       "published": "21 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-21T15:00:00+00:00"
-    },
-    {
-      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 19)",
-      "link": "https://singularityhub.com/2026/12/19/this-weeks-awesome-tech-stories-from-around-the-web-through-december-19-2/",
-      "published": "19 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-19T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+      "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
       "published": "24 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-24T10:39:57+01:00"
+      "sort_date": "2026-12-24T19:00:35+01:00"
     },
     {
-      "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
+      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
       "published": "24 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-24T10:24:41+01:00"
+      "sort_date": "2026-12-24T17:31:03+01:00"
     },
     {
-      "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-      "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
       "published": "24 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-24T09:48:06+01:00"
+      "sort_date": "2026-12-24T17:17:52+01:00"
     },
     {
-      "title": "UN bestätigen Catherine Pollard als Übergangschefin",
-      "link": "https://www.dw.com/de/un-bestätigen-catherine-pollard-als-übergangschefin/a-80291294?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "24 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-24T09:36:00+00:00"
-    },
-    {
-      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-      "link": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+      "title": "Klimaresistenter Hopfen  - schmeckt das Bier bald anders?",
+      "link": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
       "published": "24 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-24T09:03:46+01:00"
+      "sort_date": "2026-12-24T15:46:07+01:00"
+    },
+    {
+      "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+      "link": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+      "published": "24 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-24T15:16:26+01:00"
     }
   ],
   "Food": []
