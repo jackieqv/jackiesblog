@@ -75,6 +75,13 @@
   ],
   "Science": [
     {
+      "title": "The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?",
+      "link": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/",
+      "published": "25 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-25T15:00:15+00:00"
+    },
+    {
       "title": "Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers",
       "link": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/",
       "published": "24 Dec 2026",
@@ -101,50 +108,43 @@
       "published": "21 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-21T16:25:56+00:00"
-    },
-    {
-      "title": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
-      "link": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
-      "published": "21 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-21T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+      "title": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
       "published": "25 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-25T09:23:47+01:00"
+      "sort_date": "2026-12-25T19:09:04+01:00"
     },
     {
-      "title": "Libyens Hauptstadt-Flughafen nach einem Jahrzehnt wieder offen",
-      "link": "https://www.dw.com/de/libyens-hauptstadt-flughafen-nach-einem-jahrzehnt-wieder-offen/a-80294327?maca=de-rss-de-top-1016-xml-mrss",
+      "title": "Kirchen rufen zu mehr Mitgefühl auf",
+      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+      "published": "25 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-25T17:02:39+01:00"
+    },
+    {
+      "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+      "published": "25 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-25T15:57:35+01:00"
+    },
+    {
+      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "published": "25 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-25T15:09:48+01:00"
+    },
+    {
+      "title": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
+      "link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-top-1016-xml-mrss",
       "published": "25 Dec 2026",
       "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-25T09:13:00+00:00"
-    },
-    {
-      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-      "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-      "published": "25 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-25T09:05:40+01:00"
-    },
-    {
-      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-      "published": "25 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-25T08:40:55+01:00"
-    },
-    {
-      "title": "Harry Potter kehrt zurück - diesmal als Serie",
-      "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-      "published": "25 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-25T08:17:33+01:00"
+      "sort_date": "2026-12-25T14:07:00+00:00"
     }
   ],
   "Food": []
