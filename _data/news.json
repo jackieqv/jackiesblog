@@ -112,6 +112,20 @@
   ],
   "News": [
     {
+      "title": "Erneut Proteste gegen Regierung in Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+      "published": "26 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-26T22:00:34+01:00"
+    },
+    {
+      "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+      "published": "26 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-26T20:45:20+01:00"
+    },
+    {
       "title": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
       "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
       "published": "26 Dec 2026",
@@ -131,20 +145,6 @@
       "published": "26 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-12-26T17:33:47+01:00"
-    },
-    {
-      "title": "Selenskyj warnt vor neuen russischen Angriffen",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-      "published": "26 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-26T16:56:28+01:00"
-    },
-    {
-      "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-      "published": "26 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-26T16:45:43+01:00"
     }
   ],
   "Food": []
