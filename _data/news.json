@@ -112,39 +112,39 @@
   ],
   "News": [
     {
-      "title": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
+      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+      "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+      "published": "26 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-26T00:53:00+01:00"
+    },
+    {
+      "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+      "published": "25 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-25T22:40:36+01:00"
+    },
+    {
+      "title": "EU: Sorgenvoller Blick auf viele Wahlen",
+      "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+      "published": "25 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-25T20:21:23+01:00"
+    },
+    {
+      "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
+      "link": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
+      "published": "25 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-25T19:41:30+01:00"
+    },
+    {
+      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
       "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
       "published": "25 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-12-25T19:09:04+01:00"
-    },
-    {
-      "title": "Kirchen rufen zu mehr Mitgefühl auf",
-      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
-      "published": "25 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-25T17:02:39+01:00"
-    },
-    {
-      "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
-      "published": "25 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-25T15:57:35+01:00"
-    },
-    {
-      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-      "published": "25 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-25T15:09:48+01:00"
-    },
-    {
-      "title": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
-      "link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "25 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-25T14:07:00+00:00"
     }
   ],
   "Food": []
