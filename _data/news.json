@@ -112,18 +112,25 @@
   ],
   "News": [
     {
+      "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+      "published": "28 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-28T00:36:34+01:00"
+    },
+    {
       "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
       "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
       "published": "27 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-27T20:22:42+01:00"
+      "sort_date": "2026-12-27T21:12:12+01:00"
     },
     {
-      "title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
-      "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+      "title": "Leben nach dem Verbot: Wie Transmenschen in Russland heute überleben",
+      "link": "https://www.dw.com/de/leben-nach-dem-verbot-wie-transmenschen-in-russland-heute-überleben/a-80054730?maca=de-rss-de-top-1016-xml-mrss",
       "published": "27 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-27T19:56:23+01:00"
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-27T20:55:00+00:00"
     },
     {
       "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
@@ -138,13 +145,6 @@
       "published": "27 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-12-27T17:28:14+01:00"
-    },
-    {
-      "title": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
-      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
-      "published": "27 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-27T17:10:27+01:00"
     }
   ],
   "Food": []
