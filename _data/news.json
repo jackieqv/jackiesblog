@@ -75,6 +75,13 @@
   ],
   "Science": [
     {
+      "title": "2027 Could Be the Year the Robot Butler Finally Arrives",
+      "link": "https://singularityhub.com/2026/12/28/your-robot-butler-arrives-in-2027/",
+      "published": "28 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-28T15:00:00+00:00"
+    },
+    {
       "title": "These Were SingularityHub’s Top 10 Stories in 2026",
       "link": "https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/",
       "published": "26 Dec 2026",
@@ -101,50 +108,43 @@
       "published": "23 Dec 2026",
       "source": "Quanta Magazine",
       "sort_date": "2026-12-23T15:18:59+00:00"
-    },
-    {
-      "title": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
-      "link": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/",
-      "published": "22 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-22T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Liveblog zum US-Angriff: ++ Havanna kritisiert \"Verstoß gegen Völkerrecht\" ++",
+      "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "published": "28 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-28T22:50:00+01:00"
+    },
+    {
+      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
       "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
       "published": "28 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-28T11:44:52+01:00"
+      "sort_date": "2026-12-28T22:35:17+01:00"
     },
     {
-      "title": "Fragen und Antworten zur Lage in Kuba",
-      "link": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
+      "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+      "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
       "published": "28 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-28T11:30:29+01:00"
+      "sort_date": "2026-12-28T20:02:28+01:00"
     },
     {
-      "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
-      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
+      "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+      "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
       "published": "28 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-28T11:09:19+01:00"
+      "sort_date": "2026-12-28T19:57:36+01:00"
     },
     {
-      "title": "Viele Tote bei Angriff auf Kirche in Mosambik",
-      "link": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
+      "title": "Silvester: Warum kochen beim Böllerverbot so viele Emotionen hoch?",
+      "link": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-top-1016-xml-mrss",
       "published": "28 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-28T10:14:03+01:00"
-    },
-    {
-      "title": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
-      "published": "28 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-28T10:05:55+01:00"
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-28T19:30:00+00:00"
     }
   ],
   "Food": []
