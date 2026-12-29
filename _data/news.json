@@ -1,42 +1,56 @@
 {
   "Education": [
     {
-      "title": "A new window to the early universe (and aliens?)",
-      "link": "https://bigthink.com/13-8/james-webb-telescope",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T16:00:00+00:00"
+      "title": "There Is No Life That Cannot Be Successfully Prosecuted From the Right Angle",
+      "link": "https://coffeeandjunk.substack.com/p/position",
+      "published": "26 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-26T12:30:37+00:00"
     },
     {
-      "title": "The cruelest people in Russian history",
-      "link": "https://bigthink.com/politics-current-affairs/worst-cruelest-people-russian-history",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T15:00:00+00:00"
+      "title": "Low Ego Is Not Thinking Less of Yourself",
+      "link": "https://coffeeandjunk.substack.com/p/low-ego",
+      "published": "12 Jul 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-07-12T12:32:08+00:00"
     },
     {
-      "title": "Mindfulness: New age craze or science-backed solution?",
-      "link": "https://bigthink.com/mind-brain/mindfulness-science",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:40:03+00:00"
+      "title": "I Cannot Quite Respect a Goodness That Refuses Effectiveness",
+      "link": "https://coffeeandjunk.substack.com/p/effective-hero",
+      "published": "21 Jun 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-06-21T12:31:15+00:00"
     },
     {
-      "title": "Big Tech and privacy: Apple flirts with the \"dark side\"",
-      "link": "https://bigthink.com/technology-innovation/big-tech-privacy-apple",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T13:00:00+00:00"
+      "title": "The Kind of Happiness That Does Not Explain Itself",
+      "link": "https://coffeeandjunk.substack.com/p/unexplained-happiness",
+      "published": "17 May 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-05-17T12:30:00+00:00"
     },
     {
-      "title": "What happens when two different respiratory viruses infect the same cell?",
-      "link": "https://bigthink.com/surprising-science/two-viruses-one-cell",
-      "published": "15 Sep 2021",
-      "source": "Big Think",
-      "sort_date": "2021-09-15T07:35:26+00:00"
+      "title": "Some Absences Are Not Problems to Be Solved but Realities to Be Carried",
+      "link": "https://coffeeandjunk.substack.com/p/absence",
+      "published": "25 Jan 2026",
+      "source": "The Sunday Wisdom",
+      "sort_date": "2026-01-25T12:31:21+00:00"
     }
   ],
   "Technology": [
+    {
+      "title": "How We Built ConfigSmart: An Intelligent Configuration Automation Solution for SAP SuccessFactors HC",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/how-we-built-configsmart-an-intelligent-configuration-automation-solution/ba-p/14548782",
+      "published": "29 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-29T08:24:09+00:00"
+    },
+    {
+      "title": "Optimizing Offer Letters with Conditional Tokens in SAP SuccessFactors Recruiting",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/optimizing-offer-letters-with-conditional-tokens-in-sap-successfactors/ba-p/14543749",
+      "published": "29 Dec 2026",
+      "source": "Human Capital Management Blog Posts by Members articles",
+      "sort_date": "2026-12-29T06:43:35+00:00"
+    },
     {
       "title": "Fixing the Religion field replication error from SAP SuccessFactors EC to ECP",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/fixing-the-religion-field-replication-error-from-sap-successfactors-ec-to/ba-p/14548078",
@@ -52,28 +66,21 @@
       "sort_date": "2026-12-27T06:10:53+00:00"
     },
     {
-      "title": "Max length 2 of target field exceeded. Source field personal_information_qat genericString CHRISTIAN",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/max-length-2-of-target-field-exceeded-source-field-personal-information-qat/ba-p/14547713",
-      "published": "26 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-26T04:52:37+00:00"
-    },
-    {
       "title": "Employee data replication issue",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/employee-data-replication-issue/ba-p/14449861",
       "published": "24 Dec 2026",
       "source": "Human Capital Management Blog Posts by Members articles",
       "sort_date": "2026-12-24T17:02:33+00:00"
-    },
-    {
-      "title": "Showing Only Vacant Positions in the Job Requisition Position Dropdown Using Field Criteria",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/showing-only-vacant-positions-in-the-job-requisition-position-dropdown/ba-p/14532819",
-      "published": "24 Dec 2026",
-      "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2026-12-24T10:21:39+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "AI Consciousness Blew Up the Chat This Year. No One Agrees What It Means",
+      "link": "https://singularityhub.com/2026/12/29/ai-consciousness-blew-up-the-chat-this-year-no-one-agrees-what-it-means/",
+      "published": "29 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-29T15:00:00+00:00"
+    },
     {
       "title": "2027 Could Be the Year the Robot Butler Finally Arrives",
       "link": "https://singularityhub.com/2026/12/28/your-robot-butler-arrives-in-2027/",
@@ -101,50 +108,43 @@
       "published": "24 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "title": "The Year Mathematics Changed Forever",
-      "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
-      "published": "23 Dec 2026",
-      "source": "Quanta Magazine",
-      "sort_date": "2026-12-23T15:18:59+00:00"
     }
   ],
   "News": [
     {
-      "title": "Liveblog zu US-Angriff: ++ Außenminister Rubio soll vor Kongress aussagen ++",
+      "title": "Liveblog zu US-Angriff: ++ Putin zeigt sich solidarisch mit Kuba ++",
       "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
       "published": "29 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T06:55:41+01:00"
+      "sort_date": "2026-12-29T17:52:40+01:00"
     },
     {
-      "title": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+      "title": "Wie Weidel und Höcke sich annäherten",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
       "published": "29 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T06:40:30+01:00"
+      "sort_date": "2026-12-29T17:04:43+01:00"
     },
     {
-      "title": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
-      "link": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+      "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
       "published": "29 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T04:12:51+01:00"
+      "sort_date": "2026-12-29T16:38:52+01:00"
     },
     {
-      "title": "Kein leichtes Jahr für die britische Königsfamilie",
-      "link": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+      "title": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
       "published": "29 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T02:52:48+01:00"
+      "sort_date": "2026-12-29T16:01:11+01:00"
     },
     {
-      "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
-      "link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+      "title": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
+      "link": "https://www.dw.com/de/tschechiens-regierung-will-nächtlichen-alkoholverkauf-einschränken/a-80313335?maca=de-rss-de-top-1016-xml-mrss",
       "published": "29 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T02:33:06+01:00"
+      "source": "Deutsche Welle: DW.com Themen des Tages",
+      "sort_date": "2026-12-29T15:59:00+00:00"
     }
   ],
   "Food": []
