@@ -112,39 +112,39 @@
   ],
   "News": [
     {
+      "title": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+      "published": "30 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-30T05:02:24+01:00"
+    },
+    {
+      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+      "published": "30 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-30T04:59:08+01:00"
+    },
+    {
+      "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+      "published": "30 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-30T03:49:12+01:00"
+    },
+    {
+      "title": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+      "published": "30 Dec 2026",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-30T01:39:41+01:00"
+    },
+    {
       "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
       "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
       "published": "30 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2026-12-30T00:05:20+01:00"
-    },
-    {
-      "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "published": "29 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T22:59:03+01:00"
-    },
-    {
-      "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
-      "published": "29 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T21:35:10+01:00"
-    },
-    {
-      "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
-      "published": "29 Dec 2026",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-29T21:24:21+01:00"
-    },
-    {
-      "title": "Von Sanktionen zu Bomben: Was bezweckt Trump mit dem Angriff auf Kuba?",
-      "link": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "29 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-29T19:29:00+00:00"
     }
   ],
   "Food": []
