@@ -38,6 +38,13 @@
   ],
   "Technology": [
     {
+      "title": "All in on AI: lessons learned from 2026, and what it means for HR",
+      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/all-in-on-ai-lessons-learned-from-2026-and-what-it-means-for-hr/ba-p/14550517",
+      "published": "31 Dec 2026",
+      "source": "Human Capital Management Blog Posts by SAP articles",
+      "sort_date": "2026-12-31T14:23:35+00:00"
+    },
+    {
       "title": "SAP SuccessFactors Employee Central: A Practical Guide to Manage Business Configuration (BCUI), HRIS",
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-employee-central-a-practical-guide-to-manage-business/ba-p/14548258",
       "published": "31 Dec 2026",
@@ -64,16 +71,16 @@
       "published": "30 Dec 2026",
       "source": "Human Capital Management Blog Posts by SAP articles",
       "sort_date": "2026-12-30T13:14:05+00:00"
-    },
-    {
-      "title": "HCM Brasil -  Novo Relatório: Validador das informações do informe de rendimentos do empregado",
-      "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-sap/hcm-brasil-novo-relat%C3%B3rio-validador-das-informa%C3%A7%C3%B5es-do-informe-de/ba-p/14548480",
-      "published": "30 Dec 2026",
-      "source": "Human Capital Management Blog Posts by SAP articles",
-      "sort_date": "2026-12-30T13:05:50+00:00"
     }
   ],
   "Science": [
+    {
+      "title": "These Were Our Favorite Tech Stories From Around the Web in 2026",
+      "link": "https://singularityhub.com/2026/12/31/these-were-our-favorite-tech-stories-from-around-the-web-in-2026/",
+      "published": "31 Dec 2026",
+      "source": "SingularityHub",
+      "sort_date": "2026-12-31T15:00:00+00:00"
+    },
     {
       "title": "AI Consciousness Blew Up the Chat This Year. No One Agrees What It Means",
       "link": "https://singularityhub.com/2026/12/29/ai-consciousness-blew-up-the-chat-this-year-no-one-agrees-what-it-means/",
@@ -101,50 +108,43 @@
       "published": "25 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-25T15:00:15+00:00"
-    },
-    {
-      "title": "Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers",
-      "link": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/",
-      "published": "24 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-24T15:00:00+00:00"
     }
   ],
   "News": [
     {
-      "title": "Mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+      "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
       "published": "31 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-31T13:14:09+01:00"
+      "sort_date": "2026-12-31T18:03:11+01:00"
     },
     {
-      "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
+      "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+      "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
       "published": "31 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-31T12:56:44+01:00"
+      "sort_date": "2026-12-31T17:49:39+01:00"
     },
     {
-      "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
+      "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
       "published": "31 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-31T12:55:13+01:00"
+      "sort_date": "2026-12-31T17:26:13+01:00"
     },
     {
-      "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+      "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
       "published": "31 Dec 2026",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2026-12-31T12:11:31+01:00"
+      "sort_date": "2026-12-31T16:47:30+01:00"
     },
     {
-      "title": "China protestiert gegen US-Auto-Importverbot",
-      "link": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-top-1016-xml-mrss",
+      "title": "Diese positiven Trends brachte 2026",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
       "published": "31 Dec 2026",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2026-12-31T11:47:00+00:00"
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2026-12-31T16:29:34+01:00"
     }
   ],
   "Food": []
