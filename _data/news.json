@@ -42,7 +42,7 @@
       "link": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/before-you-switch-on-joule-a-30-minute-employee-central-health-check/ba-p/14550745",
       "published": "01 Jan 2027",
       "source": "Human Capital Management Blog Posts by Members articles",
-      "sort_date": "2027-01-01T14:20:23+00:00"
+      "sort_date": "2027-01-01T15:30:45+00:00"
     },
     {
       "title": "All in on AI: lessons learned from 2026, and what it means for HR",
@@ -75,6 +75,13 @@
   ],
   "Science": [
     {
+      "title": "Milestone Cancer Vaccine Hints at What Comes Next",
+      "link": "https://singularityhub.com/2027/01/01/milestone-cancer-vaccine-hints-at-what-comes-next/",
+      "published": "01 Jan 2027",
+      "source": "SingularityHub",
+      "sort_date": "2027-01-01T15:00:00+00:00"
+    },
+    {
       "title": "These Were Our Favorite Tech Stories From Around the Web in 2026",
       "link": "https://singularityhub.com/2026/12/31/these-were-our-favorite-tech-stories-from-around-the-web-in-2026/",
       "published": "31 Dec 2026",
@@ -101,50 +108,43 @@
       "published": "26 Dec 2026",
       "source": "SingularityHub",
       "sort_date": "2026-12-26T15:00:38+00:00"
-    },
-    {
-      "title": "The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?",
-      "link": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/",
-      "published": "25 Dec 2026",
-      "source": "SingularityHub",
-      "sort_date": "2026-12-25T15:00:15+00:00"
     }
   ],
   "News": [
     {
-      "title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
+      "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+      "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
       "published": "01 Jan 2027",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2027-01-01T14:35:37+01:00"
+      "sort_date": "2027-01-01T20:52:14+01:00"
     },
     {
-      "title": "CDU meldet Hackerangriff auf \"Mitgliedernetz\"",
-      "link": "https://www.dw.com/de/cdu-meldet-hackerangriff-auf-mitgliedernetz/a-80331726?maca=de-rss-de-top-1016-xml-mrss",
+      "title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
+      "published": "01 Jan 2027",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2027-01-01T20:41:36+01:00"
+    },
+    {
+      "title": "Afrika 2027: Ein Kontinent stellt die Weichen",
+      "link": "https://www.dw.com/de/afrika-2027-ein-kontinent-stellt-die-weichen/a-80260237?maca=de-rss-de-top-1016-xml-mrss",
       "published": "01 Jan 2027",
       "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2027-01-01T14:07:00+00:00"
+      "sort_date": "2027-01-01T20:40:00+00:00"
     },
     {
-      "title": "Mord an neunjährigem Roma-Mädchen erschüttert Ungarn",
-      "link": "https://www.dw.com/de/mord-an-neunjährigem-roma-mädchen-erschüttert-ungarn/a-80331199?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "01 Jan 2027",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2027-01-01T14:05:00+00:00"
-    },
-    {
-      "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+      "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
       "published": "01 Jan 2027",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2027-01-01T13:15:57+01:00"
+      "sort_date": "2027-01-01T18:45:53+01:00"
     },
     {
-      "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
-      "link": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html",
+      "title": "Debatte über Böllerverbot auch zu Neujahr",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
       "published": "01 Jan 2027",
       "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2027-01-01T13:14:58+01:00"
+      "sort_date": "2027-01-01T18:38:20+01:00"
     }
   ],
   "Food": []
