@@ -1,39 +1,39 @@
 {
   "Education": [
     {
-      "title": "There Is No Life That Cannot Be Successfully Prosecuted From the Right Angle",
-      "link": "https://coffeeandjunk.substack.com/p/position",
-      "published": "26 Jul 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-07-26T12:30:37+00:00"
+      "title": "A new window to the early universe (and aliens?)",
+      "link": "https://bigthink.com/13-8/james-webb-telescope",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T16:00:00+00:00"
     },
     {
-      "title": "Low Ego Is Not Thinking Less of Yourself",
-      "link": "https://coffeeandjunk.substack.com/p/low-ego",
-      "published": "12 Jul 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-07-12T12:32:08+00:00"
+      "title": "The cruelest people in Russian history",
+      "link": "https://bigthink.com/politics-current-affairs/worst-cruelest-people-russian-history",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T15:00:00+00:00"
     },
     {
-      "title": "I Cannot Quite Respect a Goodness That Refuses Effectiveness",
-      "link": "https://coffeeandjunk.substack.com/p/effective-hero",
-      "published": "21 Jun 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-06-21T12:31:15+00:00"
+      "title": "Mindfulness: New age craze or science-backed solution?",
+      "link": "https://bigthink.com/mind-brain/mindfulness-science",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T13:40:03+00:00"
     },
     {
-      "title": "The Kind of Happiness That Does Not Explain Itself",
-      "link": "https://coffeeandjunk.substack.com/p/unexplained-happiness",
-      "published": "17 May 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-05-17T12:30:00+00:00"
+      "title": "Big Tech and privacy: Apple flirts with the \"dark side\"",
+      "link": "https://bigthink.com/technology-innovation/big-tech-privacy-apple",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T13:00:00+00:00"
     },
     {
-      "title": "Some Absences Are Not Problems to Be Solved but Realities to Be Carried",
-      "link": "https://coffeeandjunk.substack.com/p/absence",
-      "published": "25 Jan 2026",
-      "source": "The Sunday Wisdom",
-      "sort_date": "2026-01-25T12:31:21+00:00"
+      "title": "What happens when two different respiratory viruses infect the same cell?",
+      "link": "https://bigthink.com/surprising-science/two-viruses-one-cell",
+      "published": "15 Sep 2021",
+      "source": "Big Think",
+      "sort_date": "2021-09-15T07:35:26+00:00"
     }
   ],
   "Technology": [
@@ -112,6 +112,27 @@
   ],
   "News": [
     {
+      "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+      "published": "02 Jan 2027",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2027-01-02T05:54:28+01:00"
+    },
+    {
+      "title": "USA und Israel greifen Iran an",
+      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+      "published": "02 Jan 2027",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2027-01-02T05:47:17+01:00"
+    },
+    {
+      "title": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+      "published": "02 Jan 2027",
+      "source": "tagesschau.de - Die Nachrichten der ARD",
+      "sort_date": "2027-01-02T05:34:11+01:00"
+    },
+    {
       "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
       "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
       "published": "01 Jan 2027",
@@ -124,27 +145,6 @@
       "published": "01 Jan 2027",
       "source": "tagesschau.de - Die Nachrichten der ARD",
       "sort_date": "2027-01-01T20:41:36+01:00"
-    },
-    {
-      "title": "Afrika 2027: Ein Kontinent stellt die Weichen",
-      "link": "https://www.dw.com/de/afrika-2027-ein-kontinent-stellt-die-weichen/a-80260237?maca=de-rss-de-top-1016-xml-mrss",
-      "published": "01 Jan 2027",
-      "source": "Deutsche Welle: DW.com Themen des Tages",
-      "sort_date": "2027-01-01T20:40:00+00:00"
-    },
-    {
-      "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
-      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
-      "published": "01 Jan 2027",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2027-01-01T18:45:53+01:00"
-    },
-    {
-      "title": "Debatte über Böllerverbot auch zu Neujahr",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-      "published": "01 Jan 2027",
-      "source": "tagesschau.de - Die Nachrichten der ARD",
-      "sort_date": "2027-01-01T18:38:20+01:00"
     }
   ],
   "Food": []
